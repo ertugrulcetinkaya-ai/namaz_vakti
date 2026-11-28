@@ -1,0 +1,7282 @@
+{
+  "provinces": [
+    {
+      "id": "500",
+      "name": "ADANA"
+    },
+    {
+      "id": "501",
+      "name": "ADIYAMAN"
+    },
+    {
+      "id": "502",
+      "name": "AFYONKARAHİSAR"
+    },
+    {
+      "id": "503",
+      "name": "AĞRI"
+    },
+    {
+      "id": "504",
+      "name": "AKSARAY"
+    },
+    {
+      "id": "505",
+      "name": "AMASYA"
+    },
+    {
+      "id": "506",
+      "name": "ANKARA"
+    },
+    {
+      "id": "507",
+      "name": "ANTALYA"
+    },
+    {
+      "id": "508",
+      "name": "ARDAHAN"
+    },
+    {
+      "id": "509",
+      "name": "ARTVİN"
+    },
+    {
+      "id": "510",
+      "name": "AYDIN"
+    },
+    {
+      "id": "511",
+      "name": "BALIKESİR"
+    },
+    {
+      "id": "512",
+      "name": "BARTIN"
+    },
+    {
+      "id": "513",
+      "name": "BATMAN"
+    },
+    {
+      "id": "514",
+      "name": "BAYBURT"
+    },
+    {
+      "id": "515",
+      "name": "BİLECİK"
+    },
+    {
+      "id": "516",
+      "name": "BİNGÖL"
+    },
+    {
+      "id": "517",
+      "name": "BİTLİS"
+    },
+    {
+      "id": "518",
+      "name": "BOLU"
+    },
+    {
+      "id": "519",
+      "name": "BURDUR"
+    },
+    {
+      "id": "520",
+      "name": "BURSA"
+    },
+    {
+      "id": "521",
+      "name": "ÇANAKKALE"
+    },
+    {
+      "id": "522",
+      "name": "ÇANKIRI"
+    },
+    {
+      "id": "523",
+      "name": "ÇORUM"
+    },
+    {
+      "id": "524",
+      "name": "DENİZLİ"
+    },
+    {
+      "id": "525",
+      "name": "DİYARBAKIR"
+    },
+    {
+      "id": "526",
+      "name": "DÜZCE"
+    },
+    {
+      "id": "527",
+      "name": "EDİRNE"
+    },
+    {
+      "id": "528",
+      "name": "ELAZIĞ"
+    },
+    {
+      "id": "529",
+      "name": "ERZİNCAN"
+    },
+    {
+      "id": "530",
+      "name": "ERZURUM"
+    },
+    {
+      "id": "531",
+      "name": "ESKİŞEHİR"
+    },
+    {
+      "id": "532",
+      "name": "GAZİANTEP"
+    },
+    {
+      "id": "533",
+      "name": "GİRESUN"
+    },
+    {
+      "id": "534",
+      "name": "GÜMÜŞHANE"
+    },
+    {
+      "id": "535",
+      "name": "HAKKARİ"
+    },
+    {
+      "id": "536",
+      "name": "HATAY"
+    },
+    {
+      "id": "537",
+      "name": "IĞDIR"
+    },
+    {
+      "id": "538",
+      "name": "ISPARTA"
+    },
+    {
+      "id": "539",
+      "name": "İSTANBUL"
+    },
+    {
+      "id": "540",
+      "name": "İZMİR"
+    },
+    {
+      "id": "541",
+      "name": "KAHRAMANMARAŞ"
+    },
+    {
+      "id": "542",
+      "name": "KARABÜK"
+    },
+    {
+      "id": "543",
+      "name": "KARAMAN"
+    },
+    {
+      "id": "544",
+      "name": "KARS"
+    },
+    {
+      "id": "545",
+      "name": "KASTAMONU"
+    },
+    {
+      "id": "546",
+      "name": "KAYSERİ"
+    },
+    {
+      "id": "547",
+      "name": "KİLİS"
+    },
+    {
+      "id": "548",
+      "name": "KIRIKKALE"
+    },
+    {
+      "id": "549",
+      "name": "KIRKLARELİ"
+    },
+    {
+      "id": "550",
+      "name": "KIRŞEHİR"
+    },
+    {
+      "id": "551",
+      "name": "KOCAELİ"
+    },
+    {
+      "id": "552",
+      "name": "KONYA"
+    },
+    {
+      "id": "553",
+      "name": "KÜTAHYA"
+    },
+    {
+      "id": "554",
+      "name": "MALATYA"
+    },
+    {
+      "id": "555",
+      "name": "MANİSA"
+    },
+    {
+      "id": "556",
+      "name": "MARDİN"
+    },
+    {
+      "id": "557",
+      "name": "MERSİN"
+    },
+    {
+      "id": "558",
+      "name": "MUĞLA"
+    },
+    {
+      "id": "559",
+      "name": "MUŞ"
+    },
+    {
+      "id": "560",
+      "name": "NEVŞEHİR"
+    },
+    {
+      "id": "561",
+      "name": "NİĞDE"
+    },
+    {
+      "id": "562",
+      "name": "ORDU"
+    },
+    {
+      "id": "563",
+      "name": "OSMANİYE"
+    },
+    {
+      "id": "564",
+      "name": "RİZE"
+    },
+    {
+      "id": "565",
+      "name": "SAKARYA"
+    },
+    {
+      "id": "566",
+      "name": "SAMSUN"
+    },
+    {
+      "id": "567",
+      "name": "ŞANLIURFA"
+    },
+    {
+      "id": "568",
+      "name": "SİİRT"
+    },
+    {
+      "id": "569",
+      "name": "SİNOP"
+    },
+    {
+      "id": "570",
+      "name": "ŞIRNAK"
+    },
+    {
+      "id": "571",
+      "name": "SİVAS"
+    },
+    {
+      "id": "572",
+      "name": "TEKİRDAĞ"
+    },
+    {
+      "id": "573",
+      "name": "TOKAT"
+    },
+    {
+      "id": "574",
+      "name": "TRABZON"
+    },
+    {
+      "id": "575",
+      "name": "TUNCELİ"
+    },
+    {
+      "id": "576",
+      "name": "UŞAK"
+    },
+    {
+      "id": "577",
+      "name": "VAN"
+    },
+    {
+      "id": "578",
+      "name": "YALOVA"
+    },
+    {
+      "id": "579",
+      "name": "YOZGAT"
+    },
+    {
+      "id": "580",
+      "name": "ZONGULDAK"
+    }
+  ],
+  "districts": [
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9146",
+      "name": "ADANA",
+      "latitude": 37.0017,
+      "longitude": 35.3289
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9147",
+      "name": "ALADAĞ",
+      "latitude": 37.57086,
+      "longitude": 35.32583
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9148",
+      "name": "CEYHAN",
+      "latitude": 37.06481,
+      "longitude": 35.83781
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9149",
+      "name": "FEKE",
+      "latitude": 37.8748,
+      "longitude": 35.8256
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9150",
+      "name": "İMAMOĞLU",
+      "latitude": 37.29631,
+      "longitude": 35.58893
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9151",
+      "name": "KARAISALI",
+      "latitude": 37.29818,
+      "longitude": 35.1557
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9152",
+      "name": "KARATAŞ",
+      "latitude": 36.68218,
+      "longitude": 35.28848
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9153",
+      "name": "KOZAN",
+      "latitude": 37.54842,
+      "longitude": 35.76665
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9154",
+      "name": "POZANTI",
+      "latitude": 37.4973,
+      "longitude": 34.93513
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9155",
+      "name": "SAİMBEYLİ",
+      "latitude": 37.95445,
+      "longitude": 36.11081
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9156",
+      "name": "TUFANBEYLİ",
+      "latitude": 38.23245,
+      "longitude": 36.21194
+    },
+    {
+      "provinceID": "500",
+      "provinceName": "ADANA",
+      "id": "9157",
+      "name": "YUMURTALIK",
+      "latitude": 36.73304,
+      "longitude": 35.55354
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9158",
+      "name": "ADIYAMAN",
+      "latitude": 37.7644,
+      "longitude": 38.2763
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9159",
+      "name": "BESNİ",
+      "latitude": 37.60825,
+      "longitude": 37.88824
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9160",
+      "name": "ÇELİKHAN",
+      "latitude": 38.05721,
+      "longitude": 38.27613
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9161",
+      "name": "GERGER",
+      "latitude": 38.02785,
+      "longitude": 39.02779
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9162",
+      "name": "GÖLBAŞI",
+      "latitude": 37.75166,
+      "longitude": 37.63434
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9163",
+      "name": "KAHTA",
+      "latitude": 37.79887,
+      "longitude": 38.70142
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9164",
+      "name": "SAMSAT",
+      "latitude": 37.57135,
+      "longitude": 38.47387
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9165",
+      "name": "SİNCİK",
+      "latitude": 38.03609,
+      "longitude": 38.55205
+    },
+    {
+      "provinceID": "501",
+      "provinceName": "ADIYAMAN",
+      "id": "9166",
+      "name": "TUT",
+      "latitude": 37.82648,
+      "longitude": 37.95744
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9167",
+      "name": "AFYONKARAHİSAR",
+      "latitude": 38.7578,
+      "longitude": 30.5386
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9168",
+      "name": "BAŞMAKÇI",
+      "latitude": 37.88138,
+      "longitude": 30.02201
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9169",
+      "name": "BAYAT",
+      "latitude": 38.99291,
+      "longitude": 30.91899
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9170",
+      "name": "BOLVADİN",
+      "latitude": 38.76524,
+      "longitude": 31.11948
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9171",
+      "name": "ÇAY",
+      "latitude": 38.51687,
+      "longitude": 30.92614
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9172",
+      "name": "ÇOBANLAR",
+      "latitude": 38.74437,
+      "longitude": 30.83631
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9173",
+      "name": "DAZKIRI",
+      "latitude": 37.92595,
+      "longitude": 29.81071
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9174",
+      "name": "DİNAR",
+      "latitude": 38.15893,
+      "longitude": 30.2761
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9175",
+      "name": "EMİRDAĞ",
+      "latitude": 39.01179,
+      "longitude": 31.31053
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9176",
+      "name": "EVCİLER",
+      "latitude": 38.05496,
+      "longitude": 29.91235
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9177",
+      "name": "HOCALAR",
+      "latitude": 38.59536,
+      "longitude": 29.94648
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9178",
+      "name": "İHSANİYE",
+      "latitude": 39.0493,
+      "longitude": 30.45291
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9179",
+      "name": "İSCEHİSAR",
+      "latitude": 38.92571,
+      "longitude": 30.76947
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9180",
+      "name": "KIZILÖREN",
+      "latitude": 38.25687,
+      "longitude": 30.17043
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9181",
+      "name": "SANDIKLI",
+      "latitude": 38.46202,
+      "longitude": 30.18316
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9182",
+      "name": "SİNANPAŞA",
+      "latitude": 38.7472,
+      "longitude": 30.2438
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9183",
+      "name": "ŞUHUT",
+      "latitude": 38.45486,
+      "longitude": 30.5848
+    },
+    {
+      "provinceID": "502",
+      "provinceName": "AFYONKARAHİSAR",
+      "id": "9184",
+      "name": "SULTANDAĞI",
+      "latitude": 38.61967,
+      "longitude": 31.36857
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9185",
+      "name": "AĞRI",
+      "latitude": 39.7186,
+      "longitude": 43.0508
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9186",
+      "name": "DİYADİN",
+      "latitude": 39.4445,
+      "longitude": 43.62257
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9187",
+      "name": "DOĞUBEYAZIT",
+      "latitude": 39.57389,
+      "longitude": 44.04528
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9188",
+      "name": "ELEŞKİRT",
+      "latitude": 39.81144,
+      "longitude": 42.64283
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9189",
+      "name": "PATNOS",
+      "latitude": 39.17719,
+      "longitude": 42.88585
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9190",
+      "name": "TAŞLIÇAY",
+      "latitude": 39.61125,
+      "longitude": 43.40393
+    },
+    {
+      "provinceID": "503",
+      "provinceName": "AĞRI",
+      "id": "9191",
+      "name": "TUTAK",
+      "latitude": 39.51091,
+      "longitude": 42.69423
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9192",
+      "name": "AĞAÇÖREN",
+      "latitude": 38.8146,
+      "longitude": 33.88262
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9193",
+      "name": "AKSARAY",
+      "latitude": 38.3742,
+      "longitude": 34.0289
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9194",
+      "name": "ESKİL",
+      "latitude": 38.32175,
+      "longitude": 33.4127
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9195",
+      "name": "GÜLAĞAÇ",
+      "latitude": 38.42558,
+      "longitude": 34.32321
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9196",
+      "name": "GÜZELYURT",
+      "latitude": 38.28576,
+      "longitude": 34.31612
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "17877",
+      "name": "ORTAKÖY",
+      "latitude": 38.76279,
+      "longitude": 34.07502
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "9197",
+      "name": "SARIYAHŞİ",
+      "latitude": 38.97268,
+      "longitude": 33.86083
+    },
+    {
+      "provinceID": "504",
+      "provinceName": "AKSARAY",
+      "id": "20069",
+      "name": "SULTANHANI",
+      "latitude": 38.23555,
+      "longitude": 33.61246
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9198",
+      "name": "AMASYA",
+      "latitude": 40.6524,
+      "longitude": 35.8288
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9199",
+      "name": "GÖYNÜCEK",
+      "latitude": 40.39501,
+      "longitude": 35.53211
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9200",
+      "name": "GÜMÜŞHACIKÖY",
+      "latitude": 40.90448,
+      "longitude": 35.18603
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9201",
+      "name": "HAMAMÖZÜ",
+      "latitude": 40.7806,
+      "longitude": 35.07239
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9202",
+      "name": "MERZİFON",
+      "latitude": 40.82976,
+      "longitude": 35.42118
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9203",
+      "name": "SULUOVA",
+      "latitude": 40.79039,
+      "longitude": 35.70265
+    },
+    {
+      "provinceID": "505",
+      "provinceName": "AMASYA",
+      "id": "9204",
+      "name": "TAŞOVA",
+      "latitude": 40.78448,
+      "longitude": 36.26766
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9205",
+      "name": "AKYURT",
+      "latitude": 40.11213,
+      "longitude": 33.14638
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9206",
+      "name": "ANKARA",
+      "latitude": 39.9199,
+      "longitude": 32.8543
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9207",
+      "name": "AYAŞ",
+      "latitude": 40.01202,
+      "longitude": 32.2616
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9208",
+      "name": "BALA",
+      "latitude": 39.45853,
+      "longitude": 33.16215
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9209",
+      "name": "BEYPAZARI",
+      "latitude": 40.14987,
+      "longitude": 31.91714
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9210",
+      "name": "ÇAMLIDERE",
+      "latitude": 40.48296,
+      "longitude": 32.36256
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9211",
+      "name": "CUBUK",
+      "latitude": 40.31471,
+      "longitude": 33.02911
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9212",
+      "name": "ELMADAĞ",
+      "latitude": 39.8829,
+      "longitude": 33.21778
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9213",
+      "name": "EVREN",
+      "latitude": 39.04229,
+      "longitude": 33.7424
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9214",
+      "name": "GÜDÜL",
+      "latitude": 40.23121,
+      "longitude": 32.23029
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9215",
+      "name": "HAYMANA",
+      "latitude": 39.28923,
+      "longitude": 32.54354
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9217",
+      "name": "KAHRAMANKAZAN",
+      "latitude": 40.19568,
+      "longitude": 32.66859
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9216",
+      "name": "KALECİK",
+      "latitude": 40.19908,
+      "longitude": 33.43507
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9218",
+      "name": "KIZILCAHAMAM",
+      "latitude": 40.47535,
+      "longitude": 32.64118
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9219",
+      "name": "NALLIHAN",
+      "latitude": 40.17556,
+      "longitude": 31.30982
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9220",
+      "name": "POLATLI",
+      "latitude": 39.44912,
+      "longitude": 32.12315
+    },
+    {
+      "provinceID": "506",
+      "provinceName": "ANKARA",
+      "id": "9221",
+      "name": "ŞEREFLİKOÇHİSAR",
+      "latitude": 38.97113,
+      "longitude": 33.49744
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9222",
+      "name": "AKSEKİ",
+      "latitude": 37.06757,
+      "longitude": 31.78243
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9223",
+      "name": "AKSU",
+      "latitude": 37.03979,
+      "longitude": 30.83543
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9224",
+      "name": "ALANYA",
+      "latitude": 36.59765,
+      "longitude": 32.1078
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9225",
+      "name": "ANTALYA",
+      "latitude": 36.9081,
+      "longitude": 30.6956
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9226",
+      "name": "DEMRE",
+      "latitude": 36.28292,
+      "longitude": 29.93023
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9227",
+      "name": "ELMALI",
+      "latitude": 36.71772,
+      "longitude": 29.95237
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9228",
+      "name": "FİNİKE",
+      "latitude": 36.43248,
+      "longitude": 30.05922
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9229",
+      "name": "GAZİPAŞA",
+      "latitude": 36.32753,
+      "longitude": 32.46642
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9230",
+      "name": "GÜNDOĞMUŞ",
+      "latitude": 36.82941,
+      "longitude": 32.11742
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9231",
+      "name": "İBRADI",
+      "latitude": 37.16713,
+      "longitude": 31.53295
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9232",
+      "name": "KAŞ",
+      "latitude": 36.36422,
+      "longitude": 29.61347
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9233",
+      "name": "KEMER",
+      "latitude": 36.57504,
+      "longitude": 30.48034
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9234",
+      "name": "KORKUTELİ",
+      "latitude": 37.06904,
+      "longitude": 30.16276
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9235",
+      "name": "KUMLUCA",
+      "latitude": 36.53285,
+      "longitude": 30.30792
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9236",
+      "name": "MANAVGAT",
+      "latitude": 37.03673,
+      "longitude": 31.36247
+    },
+    {
+      "provinceID": "507",
+      "provinceName": "ANTALYA",
+      "id": "9237",
+      "name": "SERİK",
+      "latitude": 37.08268,
+      "longitude": 31.01945
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9238",
+      "name": "ARDAHAN",
+      "latitude": 41.1111,
+      "longitude": 42.7022
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9239",
+      "name": "ÇILDIR",
+      "latitude": 41.16023,
+      "longitude": 43.17007
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9240",
+      "name": "DAMAL",
+      "latitude": 41.35911,
+      "longitude": 42.8452
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9241",
+      "name": "GÖLE",
+      "latitude": 40.85456,
+      "longitude": 42.63485
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9242",
+      "name": "HANAK",
+      "latitude": 41.2717,
+      "longitude": 42.81076
+    },
+    {
+      "provinceID": "508",
+      "provinceName": "ARDAHAN",
+      "id": "9243",
+      "name": "POSOF",
+      "latitude": 41.47998,
+      "longitude": 42.71531
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9244",
+      "name": "ARDANUÇ",
+      "latitude": 41.07585,
+      "longitude": 42.15159
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9245",
+      "name": "ARHAVİ",
+      "latitude": 41.23711,
+      "longitude": 41.4046
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9246",
+      "name": "ARTVİN",
+      "latitude": 41.1833,
+      "longitude": 41.8181
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9247",
+      "name": "BORÇKA",
+      "latitude": 41.39533,
+      "longitude": 41.80434
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9248",
+      "name": "HOPA",
+      "latitude": 41.38003,
+      "longitude": 41.46039
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "20070",
+      "name": "KEMALPAŞA",
+      "latitude": 41.46893,
+      "longitude": 41.54895
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9249",
+      "name": "MURGUL",
+      "latitude": 41.22919,
+      "longitude": 41.57251
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9250",
+      "name": "ŞAVŞAT",
+      "latitude": 41.32421,
+      "longitude": 42.32903
+    },
+    {
+      "provinceID": "509",
+      "provinceName": "ARTVİN",
+      "id": "9251",
+      "name": "YUSUFELİ",
+      "latitude": 40.85151,
+      "longitude": 41.53737
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9252",
+      "name": "AYDIN",
+      "latitude": 37.8481,
+      "longitude": 27.8453
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9253",
+      "name": "BOZDOĞAN",
+      "latitude": 37.6319,
+      "longitude": 28.40106
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9254",
+      "name": "BUHARKENT",
+      "latitude": 37.9852,
+      "longitude": 28.72503
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9255",
+      "name": "ÇİNE",
+      "latitude": 37.60355,
+      "longitude": 28.05201
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9256",
+      "name": "DİDİM",
+      "latitude": 37.45123,
+      "longitude": 27.31832
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9257",
+      "name": "GERMENCİK",
+      "latitude": 37.90569,
+      "longitude": 27.56591
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9258",
+      "name": "İNCİRLİOVA",
+      "latitude": 37.88852,
+      "longitude": 27.72637
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9259",
+      "name": "KARACASU",
+      "latitude": 37.712,
+      "longitude": 28.65695
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9260",
+      "name": "KARPUZLU",
+      "latitude": 37.56669,
+      "longitude": 27.82442
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9261",
+      "name": "KOÇARLI",
+      "latitude": 37.69924,
+      "longitude": 27.70122
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9262",
+      "name": "KÖŞK",
+      "latitude": 37.92625,
+      "longitude": 28.05949
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9263",
+      "name": "KUŞADASI",
+      "latitude": 37.79928,
+      "longitude": 27.32686
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9264",
+      "name": "KUYUCAK",
+      "latitude": 37.94908,
+      "longitude": 28.57688
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9265",
+      "name": "NAZİLLİ",
+      "latitude": 37.94754,
+      "longitude": 28.3672
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9266",
+      "name": "SÖKE",
+      "latitude": 37.65349,
+      "longitude": 27.42488
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9267",
+      "name": "SULTANHİSAR",
+      "latitude": 37.93125,
+      "longitude": 28.17044
+    },
+    {
+      "provinceID": "510",
+      "provinceName": "AYDIN",
+      "id": "9268",
+      "name": "YENİPAZAR (A)",
+      "latitude": 37.7832,
+      "longitude": 28.18908
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9269",
+      "name": "AYVALIK",
+      "latitude": 39.28622,
+      "longitude": 26.77149
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9270",
+      "name": "BALIKESİR",
+      "latitude": 39.6472,
+      "longitude": 27.8881
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9271",
+      "name": "BALYA",
+      "latitude": 39.79369,
+      "longitude": 27.58744
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "17917",
+      "name": "BANDIRMA",
+      "latitude": 40.27293,
+      "longitude": 27.97287
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9272",
+      "name": "BİGADİÇ",
+      "latitude": 39.41479,
+      "longitude": 28.29894
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9273",
+      "name": "BURHANİYE",
+      "latitude": 39.42921,
+      "longitude": 27.02033
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9274",
+      "name": "DURSUNBEY",
+      "latitude": 39.54456,
+      "longitude": 28.65652
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9275",
+      "name": "EDREMİT",
+      "latitude": 39.64779,
+      "longitude": 26.90204
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "17881",
+      "name": "ERDEK",
+      "latitude": 40.46166,
+      "longitude": 27.83497
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9276",
+      "name": "GÖMEÇ",
+      "latitude": 39.36758,
+      "longitude": 26.86815
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9277",
+      "name": "GÖNEN",
+      "latitude": 40.11754,
+      "longitude": 27.61968
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9278",
+      "name": "HAVRAN",
+      "latitude": 39.59158,
+      "longitude": 27.19627
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9279",
+      "name": "İVRİNDİ",
+      "latitude": 39.51618,
+      "longitude": 27.42061
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9280",
+      "name": "KEPSUT",
+      "latitude": 39.69768,
+      "longitude": 28.2722
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "17918",
+      "name": "MANYAS",
+      "latitude": 40.05223,
+      "longitude": 27.93358
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9281",
+      "name": "MARMARA",
+      "latitude": 40.60379,
+      "longitude": 27.60036
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9282",
+      "name": "SAVAŞTEPE",
+      "latitude": 39.42299,
+      "longitude": 27.66339
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9283",
+      "name": "SINDIRGI",
+      "latitude": 39.22791,
+      "longitude": 28.28899
+    },
+    {
+      "provinceID": "511",
+      "provinceName": "BALIKESİR",
+      "id": "9284",
+      "name": "SUSURLUK",
+      "latitude": 39.90912,
+      "longitude": 28.14328
+    },
+    {
+      "provinceID": "512",
+      "provinceName": "BARTIN",
+      "id": "9285",
+      "name": "BARTIN",
+      "latitude": 41.6344,
+      "longitude": 32.3375
+    },
+    {
+      "provinceID": "512",
+      "provinceName": "BARTIN",
+      "id": "9286",
+      "name": "KURUCAŞİLE",
+      "latitude": 41.79124,
+      "longitude": 32.66265
+    },
+    {
+      "provinceID": "512",
+      "provinceName": "BARTIN",
+      "id": "9287",
+      "name": "ULUS",
+      "latitude": 41.54807,
+      "longitude": 32.6529
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9288",
+      "name": "BATMAN",
+      "latitude": 37.887,
+      "longitude": 41.132
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9289",
+      "name": "BEŞİRİ",
+      "latitude": 37.8761,
+      "longitude": 41.43265
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9290",
+      "name": "GERCÜŞ",
+      "latitude": 37.61195,
+      "longitude": 41.33687
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9291",
+      "name": "HASANKEYF",
+      "latitude": 37.69774,
+      "longitude": 41.4784
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9292",
+      "name": "KOZLUK",
+      "latitude": 38.19269,
+      "longitude": 41.43793
+    },
+    {
+      "provinceID": "513",
+      "provinceName": "BATMAN",
+      "id": "9293",
+      "name": "SASON",
+      "latitude": 38.39427,
+      "longitude": 41.41635
+    },
+    {
+      "provinceID": "514",
+      "provinceName": "BAYBURT",
+      "id": "9294",
+      "name": "AYDINTEPE",
+      "latitude": 40.45596,
+      "longitude": 40.12929
+    },
+    {
+      "provinceID": "514",
+      "provinceName": "BAYBURT",
+      "id": "9295",
+      "name": "BAYBURT",
+      "latitude": 40.2597,
+      "longitude": 40.2278
+    },
+    {
+      "provinceID": "514",
+      "provinceName": "BAYBURT",
+      "id": "9296",
+      "name": "DEMİRÖZÜ",
+      "latitude": 40.09506,
+      "longitude": 39.82836
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9297",
+      "name": "BİLECİK",
+      "latitude": 40.1431,
+      "longitude": 29.9792
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9298",
+      "name": "BOZÜYÜK",
+      "latitude": 39.83985,
+      "longitude": 29.9394
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9299",
+      "name": "GÖLPAZARI",
+      "latitude": 40.26489,
+      "longitude": 30.29817
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9300",
+      "name": "İNHİSAR",
+      "latitude": 40.069,
+      "longitude": 30.41
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "17895",
+      "name": "OSMANELİ",
+      "latitude": 40.37879,
+      "longitude": 29.98754
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "17896",
+      "name": "PAZARYERİ",
+      "latitude": 40.00483,
+      "longitude": 29.86543
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9301",
+      "name": "SÖĞÜT",
+      "latitude": 40.0185,
+      "longitude": 30.2207
+    },
+    {
+      "provinceID": "515",
+      "provinceName": "BİLECİK",
+      "id": "9302",
+      "name": "YENİPAZAR",
+      "latitude": 40.1941,
+      "longitude": 30.50683
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "17889",
+      "name": "ADAKLI",
+      "latitude": 39.22974,
+      "longitude": 40.56338
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9303",
+      "name": "BİNGÖL",
+      "latitude": 38.8861,
+      "longitude": 40.5017
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9304",
+      "name": "KARLIOVA",
+      "latitude": 39.24826,
+      "longitude": 40.96547
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9305",
+      "name": "KİGI",
+      "latitude": 39.296,
+      "longitude": 40.30799
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9306",
+      "name": "SOLHAN",
+      "latitude": 38.91615,
+      "longitude": 41.00199
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9307",
+      "name": "YAYLADERE",
+      "latitude": 39.21146,
+      "longitude": 40.06979
+    },
+    {
+      "provinceID": "516",
+      "provinceName": "BİNGÖL",
+      "id": "9308",
+      "name": "YEDİSU",
+      "latitude": 39.44545,
+      "longitude": 40.48949
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9309",
+      "name": "ADİLCEVAZ",
+      "latitude": 38.81825,
+      "longitude": 42.89126
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9310",
+      "name": "AHLAT",
+      "latitude": 38.7884,
+      "longitude": 42.37189
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9311",
+      "name": "BİTLİS",
+      "latitude": 38.4,
+      "longitude": 42.1083
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "17887",
+      "name": "GÜROYMAK",
+      "latitude": 38.58761,
+      "longitude": 42.06854
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9312",
+      "name": "HİZAN",
+      "latitude": 38.15669,
+      "longitude": 42.5091
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9313",
+      "name": "MUTKİ",
+      "latitude": 38.44027,
+      "longitude": 41.77184
+    },
+    {
+      "provinceID": "517",
+      "provinceName": "BİTLİS",
+      "id": "9314",
+      "name": "TATVAN",
+      "latitude": 38.49529,
+      "longitude": 42.50509
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9315",
+      "name": "BOLU",
+      "latitude": 40.6792,
+      "longitude": 31.5583
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9316",
+      "name": "DÖRTDİVAN",
+      "latitude": 40.59128,
+      "longitude": 32.02198
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9317",
+      "name": "GEREDE",
+      "latitude": 40.72289,
+      "longitude": 32.32416
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9318",
+      "name": "GÖYNÜK",
+      "latitude": 40.33603,
+      "longitude": 30.80496
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9319",
+      "name": "KIBRISCIK",
+      "latitude": 40.45005,
+      "longitude": 31.842
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9320",
+      "name": "MENGEN",
+      "latitude": 40.93318,
+      "longitude": 32.05795
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9321",
+      "name": "MUDURNU",
+      "latitude": 40.50589,
+      "longitude": 31.1875
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9322",
+      "name": "SEBEN",
+      "latitude": 40.42218,
+      "longitude": 31.59848
+    },
+    {
+      "provinceID": "518",
+      "provinceName": "BOLU",
+      "id": "9323",
+      "name": "YENİÇAĞA",
+      "latitude": 40.80522,
+      "longitude": 32.03592
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9324",
+      "name": "AĞLASUN",
+      "latitude": 37.61486,
+      "longitude": 30.60589
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9325",
+      "name": "ALTINYAYLA",
+      "latitude": 36.9535,
+      "longitude": 29.50161
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9326",
+      "name": "BUCAK",
+      "latitude": 37.38241,
+      "longitude": 30.60362
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9327",
+      "name": "BURDUR",
+      "latitude": 37.7203,
+      "longitude": 30.2908
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9328",
+      "name": "ÇAVDIR",
+      "latitude": 37.10539,
+      "longitude": 29.70688
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9329",
+      "name": "ÇELTİKCİ",
+      "latitude": 37.53215,
+      "longitude": 30.44158
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9330",
+      "name": "GÖLHİSAR",
+      "latitude": 37.08663,
+      "longitude": 29.49446
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9331",
+      "name": "KARAMANLI",
+      "latitude": 37.37525,
+      "longitude": 29.88789
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9332",
+      "name": "KEMER (B)",
+      "latitude": 37.37611,
+      "longitude": 30.07806
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9333",
+      "name": "TEFENNİ",
+      "latitude": 37.2629,
+      "longitude": 29.77087
+    },
+    {
+      "provinceID": "519",
+      "provinceName": "BURDUR",
+      "id": "9334",
+      "name": "YEŞİLOVA",
+      "latitude": 37.57059,
+      "longitude": 29.77352
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9335",
+      "name": "BURSA",
+      "latitude": 40.1972,
+      "longitude": 29.0622
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9336",
+      "name": "BÜYÜK ORHAN",
+      "latitude": 39.73508,
+      "longitude": 28.86091
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9337",
+      "name": "GEMLİK",
+      "latitude": 40.43618,
+      "longitude": 29.15189
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9338",
+      "name": "HARMANCIK",
+      "latitude": 39.68005,
+      "longitude": 29.12902
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9339",
+      "name": "İNEGÖL",
+      "latitude": 40.01715,
+      "longitude": 29.53763
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9340",
+      "name": "İZNİK",
+      "latitude": 40.47452,
+      "longitude": 29.7088
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9341",
+      "name": "KARACABEY",
+      "latitude": 40.25581,
+      "longitude": 28.37184
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9342",
+      "name": "KELES",
+      "latitude": 39.88644,
+      "longitude": 29.25307
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "17893",
+      "name": "KESTEL",
+      "latitude": 40.18506,
+      "longitude": 29.31093
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9343",
+      "name": "MUDANYA",
+      "latitude": 40.32858,
+      "longitude": 28.77784
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9344",
+      "name": "MUSTAFA KEMALPAŞA",
+      "latitude": 39.97546,
+      "longitude": 28.5215
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "17894",
+      "name": "ORHANELİ",
+      "latitude": 39.91827,
+      "longitude": 28.94944
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9345",
+      "name": "ORHANGAZİ",
+      "latitude": 40.45439,
+      "longitude": 29.37661
+    },
+    {
+      "provinceID": "520",
+      "provinceName": "BURSA",
+      "id": "9346",
+      "name": "YENİŞEHİR",
+      "latitude": 40.2661,
+      "longitude": 29.61986
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9347",
+      "name": "AYVACIK",
+      "latitude": 39.57893,
+      "longitude": 26.36211
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9348",
+      "name": "BAYRAMİÇ",
+      "latitude": 39.8277,
+      "longitude": 26.67115
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9349",
+      "name": "BİGA",
+      "latitude": 40.26549,
+      "longitude": 27.20991
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9350",
+      "name": "BOZCAADA",
+      "latitude": 39.82443,
+      "longitude": 26.03122
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9351",
+      "name": "ÇAN",
+      "latitude": 40.01678,
+      "longitude": 26.97942
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9352",
+      "name": "ÇANAKKALE",
+      "latitude": 40.1555,
+      "longitude": 26.4127
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "17882",
+      "name": "EZİNE",
+      "latitude": 39.79289,
+      "longitude": 26.29184
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9353",
+      "name": "GELİBOLU",
+      "latitude": 40.50938,
+      "longitude": 26.70321
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9354",
+      "name": "GÖKÇEADA",
+      "latitude": 40.16421,
+      "longitude": 25.84243
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9355",
+      "name": "LAPSEKİ",
+      "latitude": 40.27451,
+      "longitude": 26.79793
+    },
+    {
+      "provinceID": "521",
+      "provinceName": "ÇANAKKALE",
+      "id": "9356",
+      "name": "YENİCE",
+      "latitude": 39.88917,
+      "longitude": 27.27027
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9357",
+      "name": "ATKARACALAR",
+      "latitude": 40.84439,
+      "longitude": 33.09202
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9358",
+      "name": "BAYRAMÖREN",
+      "latitude": 40.9907,
+      "longitude": 33.17652
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9359",
+      "name": "ÇANKIRI",
+      "latitude": 40.5986,
+      "longitude": 33.6192
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9360",
+      "name": "CERKEŞ",
+      "latitude": 40.80807,
+      "longitude": 32.85145
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9361",
+      "name": "ILGAZ",
+      "latitude": 40.92989,
+      "longitude": 33.60456
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9362",
+      "name": "KIZILIRMAK",
+      "latitude": 40.38388,
+      "longitude": 33.98091
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9363",
+      "name": "KURŞUNLU",
+      "latitude": 40.81558,
+      "longitude": 33.28997
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9364",
+      "name": "ORTA",
+      "latitude": 40.60631,
+      "longitude": 33.07875
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9365",
+      "name": "ŞABANÖZÜ",
+      "latitude": 40.47151,
+      "longitude": 33.30045
+    },
+    {
+      "provinceID": "522",
+      "provinceName": "ÇANKIRI",
+      "id": "9366",
+      "name": "YAPRAKLI",
+      "latitude": 40.73009,
+      "longitude": 33.90427
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9367",
+      "name": "ALACA",
+      "latitude": 40.15297,
+      "longitude": 34.89844
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9368",
+      "name": "BAYAT",
+      "latitude": 40.65377,
+      "longitude": 34.21415
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9369",
+      "name": "BOĞAZKALE",
+      "latitude": 40.03613,
+      "longitude": 34.56062
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9370",
+      "name": "ÇORUM",
+      "latitude": 40.5522,
+      "longitude": 34.9539
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9371",
+      "name": "DODURGA",
+      "latitude": 40.84382,
+      "longitude": 34.74228
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9372",
+      "name": "İSKİLİP",
+      "latitude": 40.78206,
+      "longitude": 34.43752
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9373",
+      "name": "KARGI",
+      "latitude": 41.16135,
+      "longitude": 34.4982
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9374",
+      "name": "LAÇİN",
+      "latitude": 40.78721,
+      "longitude": 34.90457
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9375",
+      "name": "MECİTÖZÜ",
+      "latitude": 40.50747,
+      "longitude": 35.28913
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9376",
+      "name": "OĞUZLAR",
+      "latitude": 40.76994,
+      "longitude": 34.66928
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9377",
+      "name": "ORTAKÖY",
+      "latitude": 40.28406,
+      "longitude": 35.25165
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9378",
+      "name": "OSMANCIK",
+      "latitude": 41.01076,
+      "longitude": 34.80237
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9379",
+      "name": "SUNGURLU",
+      "latitude": 40.20472,
+      "longitude": 34.31401
+    },
+    {
+      "provinceID": "523",
+      "provinceName": "ÇORUM",
+      "id": "9380",
+      "name": "UĞURLUDAĞ",
+      "latitude": 40.46864,
+      "longitude": 34.41326
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "19020",
+      "name": "ACIPAYAM",
+      "latitude": 37.33181,
+      "longitude": 29.3274
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9382",
+      "name": "BABADAĞ",
+      "latitude": 37.80739,
+      "longitude": 28.86792
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9383",
+      "name": "BAKLAN",
+      "latitude": 38.00686,
+      "longitude": 29.56465
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9384",
+      "name": "BEKİLLİ",
+      "latitude": 38.24573,
+      "longitude": 29.41046
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9385",
+      "name": "BEYAĞAÇ",
+      "latitude": 37.22535,
+      "longitude": 28.89496
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9386",
+      "name": "BOZKURT",
+      "latitude": 37.80733,
+      "longitude": 29.56589
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9387",
+      "name": "BULDAN",
+      "latitude": 38.0907,
+      "longitude": 28.83548
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9388",
+      "name": "ÇAL",
+      "latitude": 38.05627,
+      "longitude": 29.37103
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9389",
+      "name": "ÇAMELİ",
+      "latitude": 37.01993,
+      "longitude": 29.26777
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9390",
+      "name": "ÇARDAK",
+      "latitude": 37.75559,
+      "longitude": 29.72978
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9391",
+      "name": "ÇİVRİL",
+      "latitude": 38.25341,
+      "longitude": 29.81124
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9392",
+      "name": "DENİZLİ",
+      "latitude": 37.84,
+      "longitude": 29.07
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9381",
+      "name": "GÜNEY",
+      "latitude": 38.16276,
+      "longitude": 29.04983
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9393",
+      "name": "HONAZ",
+      "latitude": 37.77216,
+      "longitude": 29.35308
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "17899",
+      "name": "KALE",
+      "latitude": 37.42804,
+      "longitude": 28.77969
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9395",
+      "name": "SARAYKÖY",
+      "latitude": 37.91344,
+      "longitude": 28.88839
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "9396",
+      "name": "SERİNHİSAR",
+      "latitude": 37.59923,
+      "longitude": 29.3161
+    },
+    {
+      "provinceID": "524",
+      "provinceName": "DENİZLİ",
+      "id": "17900",
+      "name": "TAVAS",
+      "latitude": 37.5006,
+      "longitude": 29.0233
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9397",
+      "name": "BİSMİL",
+      "latitude": 37.85976,
+      "longitude": 40.77675
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9398",
+      "name": "ÇERMİK",
+      "latitude": 38.05406,
+      "longitude": 39.43444
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9399",
+      "name": "ÇINAR",
+      "latitude": 37.67364,
+      "longitude": 40.20517
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9400",
+      "name": "ÇÜNGÜŞ",
+      "latitude": 38.24202,
+      "longitude": 39.31995
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9401",
+      "name": "DİCLE",
+      "latitude": 38.36475,
+      "longitude": 40.12192
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9402",
+      "name": "DİYARBAKIR",
+      "latitude": 37.9136,
+      "longitude": 40.2172
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9403",
+      "name": "EĞİL",
+      "latitude": 38.20415,
+      "longitude": 40.09977
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9404",
+      "name": "ERGANİ",
+      "latitude": 38.12159,
+      "longitude": 39.74822
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9405",
+      "name": "HANİ",
+      "latitude": 38.41855,
+      "longitude": 40.39796
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9406",
+      "name": "HAZRO",
+      "latitude": 38.23671,
+      "longitude": 40.74999
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9407",
+      "name": "KOCAKÖY",
+      "latitude": 38.25358,
+      "longitude": 40.53044
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9408",
+      "name": "KULP",
+      "latitude": 38.48177,
+      "longitude": 41.05681
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9409",
+      "name": "LİCE",
+      "latitude": 38.46252,
+      "longitude": 40.65821
+    },
+    {
+      "provinceID": "525",
+      "provinceName": "DİYARBAKIR",
+      "id": "9410",
+      "name": "SİLVAN",
+      "latitude": 38.12399,
+      "longitude": 40.95451
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9411",
+      "name": "AKÇAKOCA",
+      "latitude": 41.03337,
+      "longitude": 31.14088
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9412",
+      "name": "ÇİLİMLİ",
+      "latitude": 40.89746,
+      "longitude": 31.04848
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9413",
+      "name": "CUMAYERİ",
+      "latitude": 40.90666,
+      "longitude": 30.92006
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9414",
+      "name": "DÜZCE",
+      "latitude": 40.8417,
+      "longitude": 31.1583
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9415",
+      "name": "GÖLYAKA",
+      "latitude": 40.72972,
+      "longitude": 30.97887
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9416",
+      "name": "GÜMÜŞOVA",
+      "latitude": 40.82338,
+      "longitude": 30.92079
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9417",
+      "name": "KAYNAŞLI",
+      "latitude": 40.74613,
+      "longitude": 31.33162
+    },
+    {
+      "provinceID": "526",
+      "provinceName": "DÜZCE",
+      "id": "9418",
+      "name": "YIĞILCA",
+      "latitude": 40.95797,
+      "longitude": 31.47577
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9419",
+      "name": "EDİRNE",
+      "latitude": 41.6769,
+      "longitude": 26.5556
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9420",
+      "name": "ENEZ",
+      "latitude": 40.68313,
+      "longitude": 26.21026
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9421",
+      "name": "HAVSA",
+      "latitude": 41.555,
+      "longitude": 26.82682
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9422",
+      "name": "İPSALA",
+      "latitude": 40.91036,
+      "longitude": 26.40393
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9423",
+      "name": "KEŞAN",
+      "latitude": 40.7856,
+      "longitude": 26.58939
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9424",
+      "name": "LALAPAŞA",
+      "latitude": 41.89634,
+      "longitude": 26.74737
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9425",
+      "name": "MERİÇ",
+      "latitude": 41.18395,
+      "longitude": 26.43436
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9426",
+      "name": "SÜLOĞLU",
+      "latitude": 41.7915,
+      "longitude": 26.89807
+    },
+    {
+      "provinceID": "527",
+      "provinceName": "EDİRNE",
+      "id": "9427",
+      "name": "UZUNKÖPRÜ",
+      "latitude": 41.23746,
+      "longitude": 26.73131
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9428",
+      "name": "AĞIN",
+      "latitude": 38.94573,
+      "longitude": 38.67202
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9429",
+      "name": "ALACAKAYA",
+      "latitude": 38.48335,
+      "longitude": 39.86774
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9430",
+      "name": "ARICAK",
+      "latitude": 38.53338,
+      "longitude": 40.12539
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9431",
+      "name": "BASKİL",
+      "latitude": 38.55726,
+      "longitude": 38.66378
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9432",
+      "name": "ELAZIĞ",
+      "latitude": 38.675,
+      "longitude": 39.222
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9433",
+      "name": "KARAKOÇAN",
+      "latitude": 38.99461,
+      "longitude": 40.06413
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9434",
+      "name": "KEBAN",
+      "latitude": 38.76613,
+      "longitude": 38.75663
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9435",
+      "name": "KOVANCILAR",
+      "latitude": 38.76036,
+      "longitude": 39.81796
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9436",
+      "name": "MADEN",
+      "latitude": 38.42471,
+      "longitude": 39.58161
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9437",
+      "name": "PALU",
+      "latitude": 38.67751,
+      "longitude": 40.0282
+    },
+    {
+      "provinceID": "528",
+      "provinceName": "ELAZIĞ",
+      "id": "9438",
+      "name": "SİVRİCE",
+      "latitude": 38.40664,
+      "longitude": 39.18885
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9439",
+      "name": "ÇAYIRLI",
+      "latitude": 39.84748,
+      "longitude": 39.96602
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9440",
+      "name": "ERZİNCAN",
+      "latitude": 39.747,
+      "longitude": 39.491
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9441",
+      "name": "İLİÇ",
+      "latitude": 39.54491,
+      "longitude": 38.53365
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9442",
+      "name": "KEMAH",
+      "latitude": 39.58979,
+      "longitude": 39.0343
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9443",
+      "name": "KEMALİYE",
+      "latitude": 39.23238,
+      "longitude": 38.59098
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9444",
+      "name": "OTLUKBELİ",
+      "latitude": 39.99631,
+      "longitude": 40.04131
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9445",
+      "name": "REFAHİYE",
+      "latitude": 39.88661,
+      "longitude": 38.77775
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9446",
+      "name": "TERCAN",
+      "latitude": 39.71171,
+      "longitude": 40.37933
+    },
+    {
+      "provinceID": "529",
+      "provinceName": "ERZİNCAN",
+      "id": "9447",
+      "name": "ÜZÜMLÜ",
+      "latitude": 39.66994,
+      "longitude": 39.86758
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9448",
+      "name": "AŞKALE",
+      "latitude": 39.90656,
+      "longitude": 40.6653
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9449",
+      "name": "AZİZİYE",
+      "latitude": 40.08879,
+      "longitude": 40.98059
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9450",
+      "name": "ÇAT",
+      "latitude": 39.58433,
+      "longitude": 40.91229
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9451",
+      "name": "ERZURUM",
+      "latitude": 39.9086,
+      "longitude": 41.2769
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9452",
+      "name": "HINIS",
+      "latitude": 39.35642,
+      "longitude": 41.69741
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9453",
+      "name": "HORASAN",
+      "latitude": 40.03705,
+      "longitude": 42.20879
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9454",
+      "name": "İSPİR",
+      "latitude": 40.53012,
+      "longitude": 41.01606
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9455",
+      "name": "KARAÇOBAN",
+      "latitude": 39.34362,
+      "longitude": 42.04663
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9456",
+      "name": "KARAYAZI",
+      "latitude": 39.63219,
+      "longitude": 42.13304
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9457",
+      "name": "KÖPRÜKÖY",
+      "latitude": 39.89215,
+      "longitude": 41.88871
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9458",
+      "name": "NARMAN",
+      "latitude": 40.29342,
+      "longitude": 41.89541
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9459",
+      "name": "OLTU",
+      "latitude": 40.5543,
+      "longitude": 41.95331
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9460",
+      "name": "OLUR",
+      "latitude": 40.84439,
+      "longitude": 42.09982
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9461",
+      "name": "PASİNLER",
+      "latitude": 39.99812,
+      "longitude": 41.64359
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9462",
+      "name": "PAZARYOLU",
+      "latitude": 40.42944,
+      "longitude": 40.68705
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9463",
+      "name": "ŞENKAYA",
+      "latitude": 40.59458,
+      "longitude": 42.36795
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9464",
+      "name": "TEKMAN",
+      "latitude": 39.60095,
+      "longitude": 41.44218
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9465",
+      "name": "TORTUM",
+      "latitude": 40.36525,
+      "longitude": 41.43371
+    },
+    {
+      "provinceID": "530",
+      "provinceName": "ERZURUM",
+      "id": "9466",
+      "name": "UZUNDERE",
+      "latitude": 40.58407,
+      "longitude": 41.6076
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9467",
+      "name": "ALPU",
+      "latitude": 39.85664,
+      "longitude": 30.99745
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9468",
+      "name": "BEYLİKOVA",
+      "latitude": 39.70183,
+      "longitude": 31.25659
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9469",
+      "name": "ÇİFTELER",
+      "latitude": 39.3263,
+      "longitude": 31.06455
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9470",
+      "name": "ESKİŞEHİR",
+      "latitude": 39.7714,
+      "longitude": 30.5183
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9471",
+      "name": "GÜNYÜZÜ",
+      "latitude": 39.33695,
+      "longitude": 31.85729
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9472",
+      "name": "HAN",
+      "latitude": 39.17664,
+      "longitude": 30.79443
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9473",
+      "name": "İNÖNÜ",
+      "latitude": 39.76286,
+      "longitude": 30.12608
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9474",
+      "name": "MAHMUDİYE",
+      "latitude": 39.53366,
+      "longitude": 30.96887
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "33292",
+      "name": "MİHALGAZİ",
+      "latitude": 40.01368,
+      "longitude": 30.55148
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9475",
+      "name": "MİHALIÇÇIK",
+      "latitude": 39.8747,
+      "longitude": 31.50114
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "17919",
+      "name": "SARICAKAYA",
+      "latitude": 40.07228,
+      "longitude": 30.68846
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9476",
+      "name": "SEYİTGAZİ",
+      "latitude": 39.3731,
+      "longitude": 30.61354
+    },
+    {
+      "provinceID": "531",
+      "provinceName": "ESKİŞEHİR",
+      "id": "9477",
+      "name": "SİVRİHİSAR",
+      "latitude": 39.40819,
+      "longitude": 31.54026
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9478",
+      "name": "ARABAN",
+      "latitude": 37.43298,
+      "longitude": 37.76724
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9479",
+      "name": "GAZİANTEP",
+      "latitude": 37.0594,
+      "longitude": 37.3825
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9480",
+      "name": "İSLAHİYE",
+      "latitude": 36.97978,
+      "longitude": 36.69114
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9481",
+      "name": "KARKAMIŞ",
+      "latitude": 36.85311,
+      "longitude": 37.89631
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9482",
+      "name": "NİZİP",
+      "latitude": 37.05256,
+      "longitude": 37.78052
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9483",
+      "name": "NURDAĞI",
+      "latitude": 37.15997,
+      "longitude": 36.8781
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9484",
+      "name": "OĞUZELİ",
+      "latitude": 36.86413,
+      "longitude": 37.57483
+    },
+    {
+      "provinceID": "532",
+      "provinceName": "GAZİANTEP",
+      "id": "9485",
+      "name": "YAVUZELİ",
+      "latitude": 37.30872,
+      "longitude": 37.64069
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9486",
+      "name": "ALUCRA",
+      "latitude": 40.38648,
+      "longitude": 38.79006
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9487",
+      "name": "BULANCAK",
+      "latitude": 40.72422,
+      "longitude": 38.14626
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9488",
+      "name": "ÇAMOLUK",
+      "latitude": 40.13858,
+      "longitude": 38.75988
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9489",
+      "name": "ÇANAKÇI",
+      "latitude": 40.87212,
+      "longitude": 39.05655
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9490",
+      "name": "DERELİ",
+      "latitude": 40.61349,
+      "longitude": 38.38836
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9491",
+      "name": "DOĞANKENT",
+      "latitude": 40.79627,
+      "longitude": 38.95244
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9492",
+      "name": "ESPİYE",
+      "latitude": 40.84313,
+      "longitude": 38.72091
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9493",
+      "name": "EYNESİL",
+      "latitude": 41.01851,
+      "longitude": 39.12804
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9494",
+      "name": "GİRESUN",
+      "latitude": 40.917,
+      "longitude": 38.3874
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9495",
+      "name": "GÖRELE",
+      "latitude": 40.95243,
+      "longitude": 39.02507
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9496",
+      "name": "GÜCE",
+      "latitude": 40.70689,
+      "longitude": 38.78616
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9497",
+      "name": "KEŞAP",
+      "latitude": 40.84787,
+      "longitude": 38.55736
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9498",
+      "name": "PİRAZİZ",
+      "latitude": 40.86933,
+      "longitude": 38.08622
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "16706",
+      "name": "ŞEBİNKARAHİSAR",
+      "latitude": 40.33453,
+      "longitude": 38.39899
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9499",
+      "name": "TİREBOLU",
+      "latitude": 40.92889,
+      "longitude": 38.86674
+    },
+    {
+      "provinceID": "533",
+      "provinceName": "GİRESUN",
+      "id": "9500",
+      "name": "YAĞLIDERE",
+      "latitude": 40.71376,
+      "longitude": 38.63334
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "9501",
+      "name": "GÜMÜŞHANE",
+      "latitude": 40.4597,
+      "longitude": 39.4778
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "16746",
+      "name": "KELKİT",
+      "latitude": 40.04949,
+      "longitude": 39.45695
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "9502",
+      "name": "KÖSE",
+      "latitude": 40.2265,
+      "longitude": 39.6962
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "9503",
+      "name": "KÜRTÜN",
+      "latitude": 40.64675,
+      "longitude": 39.02759
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "9504",
+      "name": "ŞİRAN",
+      "latitude": 40.19062,
+      "longitude": 39.09897
+    },
+    {
+      "provinceID": "534",
+      "provinceName": "GÜMÜŞHANE",
+      "id": "9505",
+      "name": "TORUL",
+      "latitude": 40.51194,
+      "longitude": 39.24206
+    },
+    {
+      "provinceID": "535",
+      "provinceName": "HAKKARİ",
+      "id": "9506",
+      "name": "ÇUKURCA",
+      "latitude": 37.30911,
+      "longitude": 43.64303
+    },
+    {
+      "provinceID": "535",
+      "provinceName": "HAKKARİ",
+      "id": "20067",
+      "name": "DERECİK",
+      "latitude": 37.10515,
+      "longitude": 44.35007
+    },
+    {
+      "provinceID": "535",
+      "provinceName": "HAKKARİ",
+      "id": "9507",
+      "name": "HAKKARİ",
+      "latitude": 37.5744,
+      "longitude": 43.7408
+    },
+    {
+      "provinceID": "535",
+      "provinceName": "HAKKARİ",
+      "id": "9508",
+      "name": "ŞEMDİNLİ",
+      "latitude": 37.29618,
+      "longitude": 44.52277
+    },
+    {
+      "provinceID": "535",
+      "provinceName": "HAKKARİ",
+      "id": "9509",
+      "name": "YÜKSEKOVA",
+      "latitude": 37.54657,
+      "longitude": 44.24388
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9510",
+      "name": "ALTINÖZÜ",
+      "latitude": 36.08135,
+      "longitude": 36.27936
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9515",
+      "name": "ARSUZ",
+      "latitude": 36.40273,
+      "longitude": 35.96652
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9511",
+      "name": "BELEN",
+      "latitude": 36.45774,
+      "longitude": 36.18646
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9512",
+      "name": "DÖRTYOL",
+      "latitude": 36.86383,
+      "longitude": 36.29721
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9513",
+      "name": "ERZİN",
+      "latitude": 36.95097,
+      "longitude": 36.14452
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9514",
+      "name": "HASSA",
+      "latitude": 36.76837,
+      "longitude": 36.50988
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "20089",
+      "name": "HATAY",
+      "latitude": 36.2025,
+      "longitude": 36.1606
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9516",
+      "name": "İSKENDERUN",
+      "latitude": 36.61812,
+      "longitude": 36.24151
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9517",
+      "name": "KIRIKHAN",
+      "latitude": 36.53104,
+      "longitude": 36.41931
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9518",
+      "name": "KUMLU",
+      "latitude": 36.38132,
+      "longitude": 36.49435
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "17810",
+      "name": "PAYAS",
+      "latitude": 36.7499,
+      "longitude": 36.292
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9519",
+      "name": "REYHANLI",
+      "latitude": 36.28407,
+      "longitude": 36.50907
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "9520",
+      "name": "SAMANDAĞ",
+      "latitude": 36.17684,
+      "longitude": 35.9705
+    },
+    {
+      "provinceID": "536",
+      "provinceName": "HATAY",
+      "id": "16730",
+      "name": "YAYLADAĞI",
+      "latitude": 35.97,
+      "longitude": 36.09193
+    },
+    {
+      "provinceID": "537",
+      "provinceName": "IĞDIR",
+      "id": "9521",
+      "name": "ARALIK",
+      "latitude": 39.80914,
+      "longitude": 44.45951
+    },
+    {
+      "provinceID": "537",
+      "provinceName": "IĞDIR",
+      "id": "9522",
+      "name": "IĞDIR",
+      "latitude": 39.9208,
+      "longitude": 44.0444
+    },
+    {
+      "provinceID": "537",
+      "provinceName": "IĞDIR",
+      "id": "9523",
+      "name": "KARAKOYUNLU",
+      "latitude": 39.97237,
+      "longitude": 44.24681
+    },
+    {
+      "provinceID": "537",
+      "provinceName": "IĞDIR",
+      "id": "9524",
+      "name": "TUZLUCA",
+      "latitude": 39.96729,
+      "longitude": 43.56988
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9525",
+      "name": "AKSU (I)",
+      "latitude": 37.73062,
+      "longitude": 31.18928
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "17891",
+      "name": "ATABEY",
+      "latitude": 37.9642,
+      "longitude": 30.64279
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9526",
+      "name": "EĞİRDİR",
+      "latitude": 37.84279,
+      "longitude": 30.90961
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9527",
+      "name": "GELENDOST",
+      "latitude": 38.08543,
+      "longitude": 31.01812
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "17892",
+      "name": "GÖNEN",
+      "latitude": 37.93397,
+      "longitude": 30.44928
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9528",
+      "name": "ISPARTA",
+      "latitude": 37.7647,
+      "longitude": 30.5567
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9529",
+      "name": "KEÇİBORLU",
+      "latitude": 37.89926,
+      "longitude": 30.26364
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9530",
+      "name": "ŞARKİ KARAAĞAÇ",
+      "latitude": 38.02079,
+      "longitude": 31.34644
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "17816",
+      "name": "SENİRKENT",
+      "latitude": 38.14043,
+      "longitude": 30.66961
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9531",
+      "name": "SÜTCÜLER",
+      "latitude": 37.51336,
+      "longitude": 31.08347
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9532",
+      "name": "ULUBORLU",
+      "latitude": 38.07989,
+      "longitude": 30.46018
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9533",
+      "name": "YALVAÇ",
+      "latitude": 38.29824,
+      "longitude": 31.08291
+    },
+    {
+      "provinceID": "538",
+      "provinceName": "ISPARTA",
+      "id": "9534",
+      "name": "YENİSAR BADEMLİ",
+      "latitude": 37.77496,
+      "longitude": 31.36993
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9535",
+      "name": "ARNAVUTKOY",
+      "latitude": 41.22728,
+      "longitude": 28.6804
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "17865",
+      "name": "AVCILAR",
+      "latitude": 41.0249,
+      "longitude": 28.71961
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "17866",
+      "name": "BAŞAKŞEHİR",
+      "latitude": 41.09845,
+      "longitude": 28.75908
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9536",
+      "name": "BEYLİKDÜZÜ",
+      "latitude": 40.98555,
+      "longitude": 28.64649
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9537",
+      "name": "BÜYÜKÇEKMECE",
+      "latitude": 41.05583,
+      "longitude": 28.53444
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9538",
+      "name": "ÇATALCA",
+      "latitude": 41.32926,
+      "longitude": 28.36023
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9539",
+      "name": "ÇEKMEKÖY",
+      "latitude": 41.07389,
+      "longitude": 29.2824
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9540",
+      "name": "ESENYURT",
+      "latitude": 41.04267,
+      "longitude": 28.65904
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9541",
+      "name": "İSTANBUL",
+      "latitude": 41.0136,
+      "longitude": 28.955
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9542",
+      "name": "KARTAL",
+      "latitude": 40.91333,
+      "longitude": 29.2077
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9543",
+      "name": "KÜÇÜKÇEKMECE",
+      "latitude": 41.02563,
+      "longitude": 28.77665
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9544",
+      "name": "MALTEPE",
+      "latitude": 40.94695,
+      "longitude": 29.16115
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9545",
+      "name": "PENDİK",
+      "latitude": 40.95896,
+      "longitude": 29.35207
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9546",
+      "name": "SANCAKTEPE",
+      "latitude": 41.00786,
+      "longitude": 29.2644
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9547",
+      "name": "ŞİLE",
+      "latitude": 41.096,
+      "longitude": 29.61205
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9548",
+      "name": "SİLİVRİ",
+      "latitude": 41.1806,
+      "longitude": 28.18709
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9549",
+      "name": "SULTANBEYLİ",
+      "latitude": 40.96466,
+      "longitude": 29.27426
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9550",
+      "name": "SULTANGAZİ",
+      "latitude": 41.11988,
+      "longitude": 28.87474
+    },
+    {
+      "provinceID": "539",
+      "provinceName": "İSTANBUL",
+      "id": "9551",
+      "name": "TUZLA",
+      "latitude": 40.89213,
+      "longitude": 29.3734
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9552",
+      "name": "ALİAĞA",
+      "latitude": 38.80657,
+      "longitude": 27.04325
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9553",
+      "name": "BAYINDIR",
+      "latitude": 38.23563,
+      "longitude": 27.64306
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9554",
+      "name": "BERGAMA",
+      "latitude": 39.16553,
+      "longitude": 27.19184
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9555",
+      "name": "BEYDAĞ",
+      "latitude": 38.09122,
+      "longitude": 28.22907
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9556",
+      "name": "CEŞME",
+      "latitude": 38.29038,
+      "longitude": 26.40535
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9557",
+      "name": "DİKİLİ",
+      "latitude": 39.08399,
+      "longitude": 26.9135
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9558",
+      "name": "FOÇA",
+      "latitude": 38.68009,
+      "longitude": 26.83917
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9559",
+      "name": "GÜZELBAHÇE",
+      "latitude": 38.33555,
+      "longitude": 26.89057
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9560",
+      "name": "İZMİR",
+      "latitude": 38.4244,
+      "longitude": 27.1322
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9561",
+      "name": "KARABURUN",
+      "latitude": 38.55364,
+      "longitude": 26.47788
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9562",
+      "name": "KEMALPAŞA",
+      "latitude": 38.41203,
+      "longitude": 27.49177
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9563",
+      "name": "KINIK",
+      "latitude": 39.04581,
+      "longitude": 27.383
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9564",
+      "name": "KİRAZ",
+      "latitude": 38.22638,
+      "longitude": 28.30252
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "17868",
+      "name": "MENDERES",
+      "latitude": 38.15178,
+      "longitude": 27.12844
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "17869",
+      "name": "MENEMEN",
+      "latitude": 38.61836,
+      "longitude": 27.06152
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9565",
+      "name": "ÖDEMİŞ",
+      "latitude": 38.2099,
+      "longitude": 28.00223
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9566",
+      "name": "SEFERIHİSAR",
+      "latitude": 38.17654,
+      "longitude": 26.89294
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9567",
+      "name": "SELÇUK",
+      "latitude": 37.95425,
+      "longitude": 27.37576
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9568",
+      "name": "TİRE",
+      "latitude": 38.07227,
+      "longitude": 27.72529
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9569",
+      "name": "TORBALI",
+      "latitude": 38.17537,
+      "longitude": 27.37574
+    },
+    {
+      "provinceID": "540",
+      "provinceName": "İZMİR",
+      "id": "9570",
+      "name": "URLA",
+      "latitude": 38.30201,
+      "longitude": 26.64198
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9571",
+      "name": "AFŞİN",
+      "latitude": 38.35076,
+      "longitude": 36.87772
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9572",
+      "name": "ANDIRIN",
+      "latitude": 37.60869,
+      "longitude": 36.37547
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9573",
+      "name": "ÇAĞLAYANCERİT",
+      "latitude": 37.75133,
+      "longitude": 37.32125
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9574",
+      "name": "EKİNÖZÜ",
+      "latitude": 37.98916,
+      "longitude": 37.11344
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9575",
+      "name": "ELBİSTAN",
+      "latitude": 38.28541,
+      "longitude": 37.33468
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9576",
+      "name": "GÖKSUN",
+      "latitude": 38.08127,
+      "longitude": 36.55568
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9577",
+      "name": "KAHRAMANMARAŞ",
+      "latitude": 37.5753,
+      "longitude": 36.9228
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9578",
+      "name": "NURHAK",
+      "latitude": 37.95261,
+      "longitude": 37.41452
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "9579",
+      "name": "PAZARCIK",
+      "latitude": 37.44964,
+      "longitude": 37.31242
+    },
+    {
+      "provinceID": "541",
+      "provinceName": "KAHRAMANMARAŞ",
+      "id": "17908",
+      "name": "TÜRKOĞLU",
+      "latitude": 37.35458,
+      "longitude": 36.81841
+    },
+    {
+      "provinceID": "542",
+      "provinceName": "KARABÜK",
+      "id": "9580",
+      "name": "EFLANİ",
+      "latitude": 41.43282,
+      "longitude": 32.9666
+    },
+    {
+      "provinceID": "542",
+      "provinceName": "KARABÜK",
+      "id": "17890",
+      "name": "ESKİPAZAR",
+      "latitude": 40.94955,
+      "longitude": 32.55054
+    },
+    {
+      "provinceID": "542",
+      "provinceName": "KARABÜK",
+      "id": "9581",
+      "name": "KARABÜK",
+      "latitude": 41.2049,
+      "longitude": 32.6277
+    },
+    {
+      "provinceID": "542",
+      "provinceName": "KARABÜK",
+      "id": "9582",
+      "name": "OVACIK (K)",
+      "latitude": 41.05599,
+      "longitude": 32.92988
+    },
+    {
+      "provinceID": "542",
+      "provinceName": "KARABÜK",
+      "id": "9583",
+      "name": "YENİCE (K)",
+      "latitude": 41.17095,
+      "longitude": 32.30405
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9584",
+      "name": "AYRANCI",
+      "latitude": 37.30192,
+      "longitude": 33.81511
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9585",
+      "name": "BAŞYAYLA",
+      "latitude": 36.7282,
+      "longitude": 32.69425
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9586",
+      "name": "ERMENEK",
+      "latitude": 36.63125,
+      "longitude": 32.89098
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9587",
+      "name": "KARAMAN",
+      "latitude": 37.1819,
+      "longitude": 33.2181
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9588",
+      "name": "KAZIMKARABEKİR",
+      "latitude": 37.27213,
+      "longitude": 32.91545
+    },
+    {
+      "provinceID": "543",
+      "provinceName": "KARAMAN",
+      "id": "9589",
+      "name": "SARIVELİLER",
+      "latitude": 36.62609,
+      "longitude": 32.55255
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9590",
+      "name": "AKYAKA",
+      "latitude": 40.77938,
+      "longitude": 43.62481
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9591",
+      "name": "ARPAÇAY",
+      "latitude": 40.89513,
+      "longitude": 43.36611
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9592",
+      "name": "DİGOR",
+      "latitude": 40.32601,
+      "longitude": 43.4586
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9593",
+      "name": "KAĞIZMAN",
+      "latitude": 40.15976,
+      "longitude": 43.07737
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9594",
+      "name": "KARS",
+      "latitude": 40.6078,
+      "longitude": 43.0958
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9595",
+      "name": "SARIKAMIŞ",
+      "latitude": 40.22427,
+      "longitude": 42.53563
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "9596",
+      "name": "SELİM",
+      "latitude": 40.50446,
+      "longitude": 42.75739
+    },
+    {
+      "provinceID": "544",
+      "provinceName": "KARS",
+      "id": "17880",
+      "name": "SUSUZ",
+      "latitude": 40.81414,
+      "longitude": 43.10001
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9597",
+      "name": "ABANA",
+      "latitude": 41.96043,
+      "longitude": 34.0682
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9598",
+      "name": "AĞLI",
+      "latitude": 41.70925,
+      "longitude": 33.55986
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9599",
+      "name": "ARAÇ",
+      "latitude": 41.20405,
+      "longitude": 33.24202
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9600",
+      "name": "AZDAVAY",
+      "latitude": 41.70576,
+      "longitude": 33.35107
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9601",
+      "name": "BOZKURT (K)",
+      "latitude": 41.8739,
+      "longitude": 34.02813
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9602",
+      "name": "ÇATALZEYTİN",
+      "latitude": 41.86065,
+      "longitude": 34.18992
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9603",
+      "name": "CİDE",
+      "latitude": 41.86567,
+      "longitude": 33.05702
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9604",
+      "name": "DADAY",
+      "latitude": 41.4732,
+      "longitude": 33.37226
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "17885",
+      "name": "DEVREKANİ",
+      "latitude": 41.67752,
+      "longitude": 33.9267
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9605",
+      "name": "DOĞANYURT",
+      "latitude": 41.9476,
+      "longitude": 33.43828
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9606",
+      "name": "HANÖNÜ",
+      "latitude": 41.635,
+      "longitude": 34.45647
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9607",
+      "name": "İHSANGAZİ",
+      "latitude": 41.15736,
+      "longitude": 33.55755
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9608",
+      "name": "İNEBOLU",
+      "latitude": 41.91701,
+      "longitude": 33.74543
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9609",
+      "name": "KASTAMONU",
+      "latitude": 41.3887,
+      "longitude": 33.7827
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9610",
+      "name": "KÜRE",
+      "latitude": 41.81079,
+      "longitude": 33.67252
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9611",
+      "name": "PINARBAŞI (K)",
+      "latitude": 41.64247,
+      "longitude": 33.04698
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9612",
+      "name": "ŞENPAZAR",
+      "latitude": 41.81668,
+      "longitude": 33.22685
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "17886",
+      "name": "SEYDİLER",
+      "latitude": 41.62836,
+      "longitude": 33.69567
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9613",
+      "name": "TAŞKÖPRÜ",
+      "latitude": 41.46813,
+      "longitude": 34.20751
+    },
+    {
+      "provinceID": "545",
+      "provinceName": "KASTAMONU",
+      "id": "9614",
+      "name": "TOSYA",
+      "latitude": 40.99301,
+      "longitude": 34.04387
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9615",
+      "name": "AKKIŞLA",
+      "latitude": 38.99527,
+      "longitude": 36.20645
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9616",
+      "name": "BÜNYAN",
+      "latitude": 38.80705,
+      "longitude": 35.94515
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9617",
+      "name": "DEVELİ",
+      "latitude": 38.26701,
+      "longitude": 35.59606
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9618",
+      "name": "FELAHİYE",
+      "latitude": 39.09595,
+      "longitude": 35.54549
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9619",
+      "name": "İNCESU",
+      "latitude": 38.6277,
+      "longitude": 35.20661
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9620",
+      "name": "KAYSERİ",
+      "latitude": 38.7205,
+      "longitude": 35.4826
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9621",
+      "name": "ÖZVATAN",
+      "latitude": 39.13497,
+      "longitude": 35.75303
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9622",
+      "name": "PINARBAŞI",
+      "latitude": 38.8266,
+      "longitude": 36.47337
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9623",
+      "name": "SARIOĞLAN",
+      "latitude": 39.09965,
+      "longitude": 35.93499
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9624",
+      "name": "SARIZ",
+      "latitude": 38.48252,
+      "longitude": 36.52931
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9625",
+      "name": "TOMARZA",
+      "latitude": 38.42013,
+      "longitude": 35.92215
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9626",
+      "name": "YAHYALI",
+      "latitude": 37.96938,
+      "longitude": 35.41451
+    },
+    {
+      "provinceID": "546",
+      "provinceName": "KAYSERİ",
+      "id": "9627",
+      "name": "YEŞİLHİSAR",
+      "latitude": 38.32988,
+      "longitude": 35.10809
+    },
+    {
+      "provinceID": "547",
+      "provinceName": "KİLİS",
+      "id": "9628",
+      "name": "ELBEYLİ",
+      "latitude": 36.71918,
+      "longitude": 37.44266
+    },
+    {
+      "provinceID": "547",
+      "provinceName": "KİLİS",
+      "id": "9629",
+      "name": "KİLİS",
+      "latitude": 36.717,
+      "longitude": 37.117
+    },
+    {
+      "provinceID": "547",
+      "provinceName": "KİLİS",
+      "id": "9630",
+      "name": "MUSABEYLİ",
+      "latitude": 36.90855,
+      "longitude": 36.94106
+    },
+    {
+      "provinceID": "547",
+      "provinceName": "KİLİS",
+      "id": "17907",
+      "name": "POLATELİ",
+      "latitude": 36.843,
+      "longitude": 37.12949
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9631",
+      "name": "BALISEYH",
+      "latitude": 39.95966,
+      "longitude": 33.7545
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9632",
+      "name": "CELEBI",
+      "latitude": 39.48473,
+      "longitude": 33.4823
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9633",
+      "name": "DELICE",
+      "latitude": 39.96053,
+      "longitude": 34.00314
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9634",
+      "name": "KARAKECILI",
+      "latitude": 39.56963,
+      "longitude": 33.37954
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "17897",
+      "name": "KESKİN",
+      "latitude": 39.65351,
+      "longitude": 33.69483
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9635",
+      "name": "KIRIKKALE",
+      "latitude": 39.84,
+      "longitude": 33.5053
+    },
+    {
+      "provinceID": "548",
+      "provinceName": "KIRIKKALE",
+      "id": "9636",
+      "name": "SULAKYURT",
+      "latitude": 40.19392,
+      "longitude": 33.76112
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "17903",
+      "name": "BABAESKİ",
+      "latitude": 41.48265,
+      "longitude": 27.09653
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9637",
+      "name": "DEMIRKOY",
+      "latitude": 41.8693,
+      "longitude": 27.80043
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9638",
+      "name": "KIRKLARELİ",
+      "latitude": 41.7333,
+      "longitude": 27.2167
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9639",
+      "name": "LULEBURGAZ",
+      "latitude": 41.40354,
+      "longitude": 27.40983
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9640",
+      "name": "PEHLIVANKOY",
+      "latitude": 41.38208,
+      "longitude": 26.94482
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9641",
+      "name": "PINARHISAR",
+      "latitude": 41.65179,
+      "longitude": 27.52618
+    },
+    {
+      "provinceID": "549",
+      "provinceName": "KIRKLARELİ",
+      "id": "9642",
+      "name": "VIZE",
+      "latitude": 41.62093,
+      "longitude": 27.83602
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "20039",
+      "name": "AKÇAKENT",
+      "latitude": 39.63154,
+      "longitude": 34.08801
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "9643",
+      "name": "AKPINAR",
+      "latitude": 39.49878,
+      "longitude": 33.95926
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "9644",
+      "name": "CICEKDAGI",
+      "latitude": 39.58552,
+      "longitude": 34.34487
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "9645",
+      "name": "KAMAN",
+      "latitude": 39.32644,
+      "longitude": 33.7171
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "9646",
+      "name": "KIRŞEHİR",
+      "latitude": 39.1425,
+      "longitude": 34.1709
+    },
+    {
+      "provinceID": "550",
+      "provinceName": "KIRŞEHİR",
+      "id": "9647",
+      "name": "MUCUR",
+      "latitude": 39.09291,
+      "longitude": 34.41506
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9648",
+      "name": "ÇAYIROVA",
+      "latitude": 40.84193,
+      "longitude": 29.39458
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9649",
+      "name": "DARICA",
+      "latitude": 40.77741,
+      "longitude": 29.3781
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9650",
+      "name": "DİLOVASI",
+      "latitude": 40.83872,
+      "longitude": 29.59073
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9651",
+      "name": "GEBZE",
+      "latitude": 40.91063,
+      "longitude": 29.55129
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9652",
+      "name": "KANDIRA",
+      "latitude": 41.04079,
+      "longitude": 30.105
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9653",
+      "name": "KARAMÜRSEL",
+      "latitude": 40.61669,
+      "longitude": 29.59414
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "17902",
+      "name": "KARTEPE",
+      "latitude": 40.69397,
+      "longitude": 30.09381
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9654",
+      "name": "KOCAELİ",
+      "latitude": 40.7653,
+      "longitude": 29.9408
+    },
+    {
+      "provinceID": "551",
+      "provinceName": "KOCAELİ",
+      "id": "9655",
+      "name": "KÖRFEZ",
+      "latitude": 40.8599,
+      "longitude": 29.74498
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9656",
+      "name": "AHIRLI",
+      "latitude": 37.23719,
+      "longitude": 32.07617
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9657",
+      "name": "AKÖREN",
+      "latitude": 37.42048,
+      "longitude": 32.36473
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9658",
+      "name": "AKŞEHİR",
+      "latitude": 38.35894,
+      "longitude": 31.46518
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9659",
+      "name": "ALTINEKİN",
+      "latitude": 38.31266,
+      "longitude": 32.8893
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9660",
+      "name": "BEYŞEHİR",
+      "latitude": 37.7094,
+      "longitude": 31.67539
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9661",
+      "name": "BOZKIR",
+      "latitude": 37.15444,
+      "longitude": 32.30485
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9662",
+      "name": "ÇELTİK",
+      "latitude": 39.00648,
+      "longitude": 31.83599
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9663",
+      "name": "CİHANBEYLİ",
+      "latitude": 38.69396,
+      "longitude": 32.88771
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9664",
+      "name": "ÇUMRA",
+      "latitude": 37.52106,
+      "longitude": 32.77076
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9665",
+      "name": "DERBENT",
+      "latitude": 37.97812,
+      "longitude": 32.01226
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9666",
+      "name": "DEREBUCAK",
+      "latitude": 37.41108,
+      "longitude": 31.54875
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9667",
+      "name": "DOĞANHİSAR",
+      "latitude": 38.13392,
+      "longitude": 31.66253
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9668",
+      "name": "EMİRGAZİ",
+      "latitude": 37.98908,
+      "longitude": 33.79496
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9669",
+      "name": "EREĞLİ",
+      "latitude": 37.66654,
+      "longitude": 34.08375
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9670",
+      "name": "GÜNEYSINIR",
+      "latitude": 37.19462,
+      "longitude": 32.70074
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "16704",
+      "name": "HADİM",
+      "latitude": 36.9235,
+      "longitude": 32.34403
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9671",
+      "name": "HALKAPINAR",
+      "latitude": 37.3644,
+      "longitude": 34.28851
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9672",
+      "name": "HÜYÜK",
+      "latitude": 37.93168,
+      "longitude": 31.59783
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9673",
+      "name": "ILGIN",
+      "latitude": 38.26807,
+      "longitude": 31.92356
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9674",
+      "name": "KADINHANI",
+      "latitude": 38.47453,
+      "longitude": 32.20742
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9675",
+      "name": "KARAPINAR",
+      "latitude": 37.7193,
+      "longitude": 33.50975
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "17872",
+      "name": "KARATAY",
+      "latitude": 37.9315,
+      "longitude": 32.98889
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9676",
+      "name": "KONYA",
+      "latitude": 37.8744,
+      "longitude": 32.4931
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9677",
+      "name": "KULU",
+      "latitude": 39.01777,
+      "longitude": 33.04563
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "17870",
+      "name": "MERAM",
+      "latitude": 37.70671,
+      "longitude": 32.2902
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "17874",
+      "name": "SARAYÖNÜ",
+      "latitude": 38.4865,
+      "longitude": 32.4473
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "17871",
+      "name": "SELÇUKLU",
+      "latitude": 38.06362,
+      "longitude": 32.50041
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9678",
+      "name": "SEYDİŞEHİR",
+      "latitude": 37.46036,
+      "longitude": 31.94311
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "17873",
+      "name": "TAŞKENT",
+      "latitude": 36.86786,
+      "longitude": 32.59288
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9679",
+      "name": "TUZLUKÇU",
+      "latitude": 38.50318,
+      "longitude": 31.66815
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9680",
+      "name": "YALIHÜYÜK",
+      "latitude": 37.31112,
+      "longitude": 32.07381
+    },
+    {
+      "provinceID": "552",
+      "provinceName": "KONYA",
+      "id": "9681",
+      "name": "YUNAK",
+      "latitude": 38.78303,
+      "longitude": 31.94958
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9682",
+      "name": "ALTINTAŞ",
+      "latitude": 39.04951,
+      "longitude": 30.03878
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9683",
+      "name": "ASLANAPA",
+      "latitude": 39.19268,
+      "longitude": 29.82175
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9684",
+      "name": "ÇAVDARHİSAR",
+      "latitude": 39.20845,
+      "longitude": 29.62249
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9685",
+      "name": "DOMANİÇ",
+      "latitude": 39.77667,
+      "longitude": 29.56911
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "17906",
+      "name": "DUMLUPINAR",
+      "latitude": 38.90096,
+      "longitude": 30.0353
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9686",
+      "name": "EMET",
+      "latitude": 39.34024,
+      "longitude": 29.31312
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9687",
+      "name": "GEDİZ",
+      "latitude": 38.99407,
+      "longitude": 29.441
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9688",
+      "name": "HİSARCIK",
+      "latitude": 39.21001,
+      "longitude": 29.23551
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9689",
+      "name": "KÜTAHYA",
+      "latitude": 39.4242,
+      "longitude": 29.9833
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9690",
+      "name": "PAZARLAR",
+      "latitude": 38.94957,
+      "longitude": 29.10419
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9691",
+      "name": "ŞAPHANE",
+      "latitude": 38.98306,
+      "longitude": 29.20056
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9692",
+      "name": "SİMAV",
+      "latitude": 39.19054,
+      "longitude": 28.93797
+    },
+    {
+      "provinceID": "553",
+      "provinceName": "KÜTAHYA",
+      "id": "9693",
+      "name": "TAVŞANLI",
+      "latitude": 39.55209,
+      "longitude": 29.43895
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9694",
+      "name": "AKÇADAĞ",
+      "latitude": 38.37396,
+      "longitude": 37.89243
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9695",
+      "name": "ARAPGİR",
+      "latitude": 38.97611,
+      "longitude": 38.47173
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9696",
+      "name": "ARGUVAN",
+      "latitude": 38.84805,
+      "longitude": 38.27003
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9697",
+      "name": "DARENDE",
+      "latitude": 38.55234,
+      "longitude": 37.5749
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9698",
+      "name": "DOĞANŞEHİR",
+      "latitude": 38.05544,
+      "longitude": 37.87805
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9699",
+      "name": "DOĞANYOL",
+      "latitude": 38.28385,
+      "longitude": 39.05446
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9700",
+      "name": "HEKİMHAN",
+      "latitude": 38.85243,
+      "longitude": 37.94404
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9701",
+      "name": "KALE (M)",
+      "latitude": 38.37044,
+      "longitude": 38.77229
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9702",
+      "name": "KULUNCAK",
+      "latitude": 38.86508,
+      "longitude": 37.65673
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9703",
+      "name": "MALATYA",
+      "latitude": 38.3502,
+      "longitude": 38.3167
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9704",
+      "name": "PÜTÜRGE",
+      "latitude": 38.16938,
+      "longitude": 38.8351
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9705",
+      "name": "YAZIHAN",
+      "latitude": 38.5843,
+      "longitude": 38.13981
+    },
+    {
+      "provinceID": "554",
+      "provinceName": "MALATYA",
+      "id": "9706",
+      "name": "YEŞİLYURT",
+      "latitude": 38.28138,
+      "longitude": 38.21776
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9707",
+      "name": "AHMETLİ",
+      "latitude": 38.53974,
+      "longitude": 27.9087
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9708",
+      "name": "AKHİSAR",
+      "latitude": 38.96499,
+      "longitude": 27.87744
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9709",
+      "name": "ALAŞEHİR",
+      "latitude": 38.34055,
+      "longitude": 28.49119
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9710",
+      "name": "DEMİRCİ",
+      "latitude": 38.97116,
+      "longitude": 28.65766
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9711",
+      "name": "GÖLMARMARA",
+      "latitude": 38.69904,
+      "longitude": 27.97029
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9712",
+      "name": "GÖRDES",
+      "latitude": 38.93506,
+      "longitude": 28.26184
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9713",
+      "name": "KIRKAĞAÇ",
+      "latitude": 39.17167,
+      "longitude": 27.81302
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9714",
+      "name": "KÖPRÜBAŞI",
+      "latitude": 38.76592,
+      "longitude": 28.41705
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9715",
+      "name": "KULA",
+      "latitude": 38.56647,
+      "longitude": 28.64543
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9716",
+      "name": "MANİSA",
+      "latitude": 38.6144,
+      "longitude": 27.4292
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9717",
+      "name": "SALİHLİ",
+      "latitude": 38.55495,
+      "longitude": 28.19483
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9718",
+      "name": "SARIGÖL",
+      "latitude": 38.22236,
+      "longitude": 28.70795
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9719",
+      "name": "SARUHANLI",
+      "latitude": 38.76723,
+      "longitude": 27.64704
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9720",
+      "name": "SELENDİ",
+      "latitude": 38.78998,
+      "longitude": 28.87269
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9721",
+      "name": "SOMA",
+      "latitude": 39.24315,
+      "longitude": 27.59716
+    },
+    {
+      "provinceID": "555",
+      "provinceName": "MANİSA",
+      "id": "9722",
+      "name": "TURGUTLU",
+      "latitude": 38.47882,
+      "longitude": 27.76333
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9723",
+      "name": "DARGECİT",
+      "latitude": 37.54092,
+      "longitude": 41.74473
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9724",
+      "name": "DERİK",
+      "latitude": 37.33002,
+      "longitude": 40.14886
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9725",
+      "name": "KIZILTEPE",
+      "latitude": 37.13099,
+      "longitude": 40.45095
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9726",
+      "name": "MARDİN",
+      "latitude": 37.3131,
+      "longitude": 40.735
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9727",
+      "name": "MAZIDAĞI",
+      "latitude": 37.46268,
+      "longitude": 40.44859
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9728",
+      "name": "MİDYAT",
+      "latitude": 37.38778,
+      "longitude": 41.36752
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9729",
+      "name": "NUSAYBİN",
+      "latitude": 37.18111,
+      "longitude": 41.3282
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "9730",
+      "name": "ÖMERLİ",
+      "latitude": 37.37626,
+      "longitude": 40.99947
+    },
+    {
+      "provinceID": "556",
+      "provinceName": "MARDİN",
+      "id": "17901",
+      "name": "SAVUR",
+      "latitude": 37.58168,
+      "longitude": 40.87865
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9731",
+      "name": "ANAMUR",
+      "latitude": 36.26503,
+      "longitude": 32.76662
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9732",
+      "name": "AYDINCIK",
+      "latitude": 36.21228,
+      "longitude": 33.30889
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9733",
+      "name": "BOZYAZI",
+      "latitude": 36.23462,
+      "longitude": 33.03844
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9734",
+      "name": "ÇAMLIYAYLA",
+      "latitude": 37.20989,
+      "longitude": 34.55697
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9735",
+      "name": "ERDEMLİ",
+      "latitude": 36.83756,
+      "longitude": 34.11393
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9736",
+      "name": "GÜLNAR",
+      "latitude": 36.36898,
+      "longitude": 33.3307
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9737",
+      "name": "MERSİN",
+      "latitude": 36.8,
+      "longitude": 34.6333
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9738",
+      "name": "MUT",
+      "latitude": 36.72146,
+      "longitude": 33.38655
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9739",
+      "name": "SİLİFKE",
+      "latitude": 36.56358,
+      "longitude": 33.81824
+    },
+    {
+      "provinceID": "557",
+      "provinceName": "MERSİN",
+      "id": "9740",
+      "name": "TARSUS",
+      "latitude": 37.06354,
+      "longitude": 34.85983
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9741",
+      "name": "BODRUM",
+      "latitude": 37.06092,
+      "longitude": 27.49903
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9742",
+      "name": "DALAMAN",
+      "latitude": 36.82927,
+      "longitude": 28.93034
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9743",
+      "name": "DATÇA",
+      "latitude": 36.74201,
+      "longitude": 27.68179
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9744",
+      "name": "FETHİYE",
+      "latitude": 36.68487,
+      "longitude": 29.14607
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9745",
+      "name": "KÖYCEĞİZ",
+      "latitude": 36.98828,
+      "longitude": 28.72789
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "17883",
+      "name": "MARMARİS",
+      "latitude": 36.83001,
+      "longitude": 28.20497
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9746",
+      "name": "MİLAS",
+      "latitude": 37.28654,
+      "longitude": 27.74303
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9747",
+      "name": "MUĞLA",
+      "latitude": 37.217,
+      "longitude": 28.367
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9748",
+      "name": "ORTACA",
+      "latitude": 36.803,
+      "longitude": 28.70384
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "17884",
+      "name": "SEYDİKEMER",
+      "latitude": 36.68551,
+      "longitude": 29.47708
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9749",
+      "name": "ULA",
+      "latitude": 37.08598,
+      "longitude": 28.4961
+    },
+    {
+      "provinceID": "558",
+      "provinceName": "MUĞLA",
+      "id": "9750",
+      "name": "YATAĞAN",
+      "latitude": 37.35712,
+      "longitude": 28.1086
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9751",
+      "name": "BULANIK",
+      "latitude": 39.06484,
+      "longitude": 42.14333
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9752",
+      "name": "HASKÖY",
+      "latitude": 38.64219,
+      "longitude": 41.75217
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9753",
+      "name": "KORKUT",
+      "latitude": 38.77132,
+      "longitude": 41.91826
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9754",
+      "name": "MALAZGİRT",
+      "latitude": 39.22453,
+      "longitude": 42.47936
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9755",
+      "name": "MUŞ",
+      "latitude": 38.7333,
+      "longitude": 41.4911
+    },
+    {
+      "provinceID": "559",
+      "provinceName": "MUŞ",
+      "id": "9756",
+      "name": "VARTO",
+      "latitude": 39.17917,
+      "longitude": 41.4573
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "9757",
+      "name": "ACIGÖL",
+      "latitude": 38.52798,
+      "longitude": 34.48802
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "17878",
+      "name": "AVANOS",
+      "latitude": 38.88317,
+      "longitude": 34.87917
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "9758",
+      "name": "HACIBEKTAŞ",
+      "latitude": 38.98579,
+      "longitude": 34.61383
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "9759",
+      "name": "KOZAKLI",
+      "latitude": 39.21784,
+      "longitude": 34.7899
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "9760",
+      "name": "NEVŞEHİR",
+      "latitude": 38.625,
+      "longitude": 34.7122
+    },
+    {
+      "provinceID": "560",
+      "provinceName": "NEVŞEHİR",
+      "id": "9761",
+      "name": "ÜRGÜP",
+      "latitude": 38.58154,
+      "longitude": 34.94971
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9762",
+      "name": "ALTUNHİSAR",
+      "latitude": 38.04441,
+      "longitude": 34.29577
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9763",
+      "name": "BOR",
+      "latitude": 37.84256,
+      "longitude": 34.49266
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9764",
+      "name": "ÇAMARDI",
+      "latitude": 37.86597,
+      "longitude": 35.06865
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9765",
+      "name": "ÇİFTLİK",
+      "latitude": 38.17314,
+      "longitude": 34.46143
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9766",
+      "name": "NİĞDE",
+      "latitude": 37.9158,
+      "longitude": 34.6936
+    },
+    {
+      "provinceID": "561",
+      "provinceName": "NİĞDE",
+      "id": "9767",
+      "name": "ULUKIŞLA",
+      "latitude": 37.55279,
+      "longitude": 34.58203
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9768",
+      "name": "AKKUŞ",
+      "latitude": 40.81893,
+      "longitude": 36.94642
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9769",
+      "name": "AYBASTI",
+      "latitude": 40.64201,
+      "longitude": 37.38419
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9770",
+      "name": "ÇAMAŞ",
+      "latitude": 40.89703,
+      "longitude": 37.53262
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9771",
+      "name": "ÇATALPINAR",
+      "latitude": 40.85467,
+      "longitude": 37.45275
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9772",
+      "name": "ÇAYBAŞI",
+      "latitude": 40.97131,
+      "longitude": 37.04543
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9773",
+      "name": "FATSA",
+      "latitude": 40.96941,
+      "longitude": 37.49859
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9774",
+      "name": "GÖLKÖY",
+      "latitude": 40.66373,
+      "longitude": 37.58747
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9775",
+      "name": "GÜLYALI",
+      "latitude": 40.94133,
+      "longitude": 38.05029
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9776",
+      "name": "GÜRGENTEPE",
+      "latitude": 40.81498,
+      "longitude": 37.58321
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9777",
+      "name": "İKİZCE",
+      "latitude": 41.02511,
+      "longitude": 37.01383
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9778",
+      "name": "KABATAŞ",
+      "latitude": 40.7482,
+      "longitude": 37.43037
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9779",
+      "name": "KORGAN",
+      "latitude": 40.75116,
+      "longitude": 37.30045
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9780",
+      "name": "KUMRU",
+      "latitude": 40.8441,
+      "longitude": 37.23657
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9781",
+      "name": "MESUDİYE",
+      "latitude": 40.50858,
+      "longitude": 37.78947
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9782",
+      "name": "ORDU",
+      "latitude": 40.983,
+      "longitude": 37.883
+    },
+    {
+      "provinceID": "562",
+      "provinceName": "ORDU",
+      "id": "9783",
+      "name": "ÜNYE",
+      "latitude": 41.01824,
+      "longitude": 37.22617
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9784",
+      "name": "BAHÇE",
+      "latitude": 37.20956,
+      "longitude": 36.58887
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9785",
+      "name": "DÜZİÇİ",
+      "latitude": 37.28939,
+      "longitude": 36.43233
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9786",
+      "name": "HASANBEYLİ",
+      "latitude": 37.104,
+      "longitude": 36.52599
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9787",
+      "name": "KADİRLİ",
+      "latitude": 37.40398,
+      "longitude": 36.11824
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9788",
+      "name": "OSMANİYE",
+      "latitude": 37.075,
+      "longitude": 36.25
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9789",
+      "name": "SUMBAS",
+      "latitude": 37.5257,
+      "longitude": 36.03526
+    },
+    {
+      "provinceID": "563",
+      "provinceName": "OSMANİYE",
+      "id": "9790",
+      "name": "TOPRAKKALE",
+      "latitude": 37.04933,
+      "longitude": 36.11747
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9791",
+      "name": "ARDEŞEN",
+      "latitude": 41.10962,
+      "longitude": 41.15069
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9792",
+      "name": "ÇAMLIHEMŞİN",
+      "latitude": 40.91303,
+      "longitude": 41.03782
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9793",
+      "name": "ÇAYELİ",
+      "latitude": 40.96263,
+      "longitude": 40.77427
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9794",
+      "name": "FINDIKLI",
+      "latitude": 41.18516,
+      "longitude": 41.26068
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9795",
+      "name": "HEMŞİN",
+      "latitude": 40.98453,
+      "longitude": 40.88051
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9796",
+      "name": "İKİZDERE",
+      "latitude": 40.69666,
+      "longitude": 40.6237
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9797",
+      "name": "İYİDERE",
+      "latitude": 40.98964,
+      "longitude": 40.3705
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9798",
+      "name": "PAZAR",
+      "latitude": 41.12839,
+      "longitude": 40.90242
+    },
+    {
+      "provinceID": "564",
+      "provinceName": "RİZE",
+      "id": "9799",
+      "name": "RİZE",
+      "latitude": 41.0247,
+      "longitude": 40.5222
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9800",
+      "name": "AKYAZI",
+      "latitude": 40.62022,
+      "longitude": 30.6873
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9801",
+      "name": "GEYVE",
+      "latitude": 40.4934,
+      "longitude": 30.30425
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9802",
+      "name": "HENDEK",
+      "latitude": 40.79942,
+      "longitude": 30.74604
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9803",
+      "name": "KARASU",
+      "latitude": 41.04715,
+      "longitude": 30.64902
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9804",
+      "name": "KAYNARCA",
+      "latitude": 41.05959,
+      "longitude": 30.35915
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9805",
+      "name": "KOCAALİ",
+      "latitude": 40.99832,
+      "longitude": 30.86712
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9806",
+      "name": "PAMUKOVA",
+      "latitude": 40.52378,
+      "longitude": 30.11436
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9807",
+      "name": "SAKARYA",
+      "latitude": 40.783,
+      "longitude": 30.4
+    },
+    {
+      "provinceID": "565",
+      "provinceName": "SAKARYA",
+      "id": "9808",
+      "name": "TARAKLI",
+      "latitude": 40.41353,
+      "longitude": 30.51108
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9809",
+      "name": "19 MAYIS",
+      "latitude": 41.4657,
+      "longitude": 36.04937
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9810",
+      "name": "ALAÇAM",
+      "latitude": 41.51433,
+      "longitude": 35.57588
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9811",
+      "name": "ASARCIK",
+      "latitude": 41.01917,
+      "longitude": 36.29363
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "17911",
+      "name": "ATAKUM",
+      "latitude": 41.3336,
+      "longitude": 36.12919
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9812",
+      "name": "AYVACIK (S)",
+      "latitude": 40.96075,
+      "longitude": 36.57134
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9813",
+      "name": "BAFRA",
+      "latitude": 41.46684,
+      "longitude": 35.82998
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9814",
+      "name": "ÇARŞAMBA",
+      "latitude": 41.18686,
+      "longitude": 36.65647
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9815",
+      "name": "HAVZA",
+      "latitude": 41.07284,
+      "longitude": 35.71208
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9816",
+      "name": "KAVAK",
+      "latitude": 41.11878,
+      "longitude": 36.02201
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9817",
+      "name": "LADİK",
+      "latitude": 40.92415,
+      "longitude": 35.96721
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9818",
+      "name": "SALIPAZARI",
+      "latitude": 41.02349,
+      "longitude": 36.81689
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9819",
+      "name": "SAMSUN",
+      "latitude": 41.2903,
+      "longitude": 36.3336
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9820",
+      "name": "TEKKEKÖY",
+      "latitude": 41.15225,
+      "longitude": 36.46791
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9821",
+      "name": "TERME",
+      "latitude": 41.18514,
+      "longitude": 36.94285
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9822",
+      "name": "VEZİRKÖPRÜ",
+      "latitude": 41.17893,
+      "longitude": 35.301
+    },
+    {
+      "provinceID": "566",
+      "provinceName": "SAMSUN",
+      "id": "9823",
+      "name": "YAKAKENT",
+      "latitude": 41.58732,
+      "longitude": 35.41496
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9824",
+      "name": "AKÇAKALE",
+      "latitude": 36.79026,
+      "longitude": 38.92554
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9825",
+      "name": "BİRECİK",
+      "latitude": 37.07185,
+      "longitude": 38.08849
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9826",
+      "name": "BOZOVA",
+      "latitude": 37.32793,
+      "longitude": 38.37794
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9827",
+      "name": "CEYLANPINAR",
+      "latitude": 36.90732,
+      "longitude": 39.85857
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9828",
+      "name": "HALFETİ",
+      "latitude": 37.28214,
+      "longitude": 38.00413
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9829",
+      "name": "HARRAN",
+      "latitude": 36.83224,
+      "longitude": 39.20938
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9830",
+      "name": "HİLVAN",
+      "latitude": 37.55542,
+      "longitude": 38.93809
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9831",
+      "name": "ŞANLIURFA",
+      "latitude": 37.1583,
+      "longitude": 38.7917
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9832",
+      "name": "SİVEREK",
+      "latitude": 37.66374,
+      "longitude": 39.39454
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9833",
+      "name": "SURUÇ",
+      "latitude": 36.9872,
+      "longitude": 38.38289
+    },
+    {
+      "provinceID": "567",
+      "provinceName": "ŞANLIURFA",
+      "id": "9834",
+      "name": "VİRANŞEHİR",
+      "latitude": 37.23491,
+      "longitude": 39.75753
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "9835",
+      "name": "BAYKAN",
+      "latitude": 38.13778,
+      "longitude": 41.7695
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "9836",
+      "name": "ERUH",
+      "latitude": 37.72619,
+      "longitude": 42.12001
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "9837",
+      "name": "KURTALAN",
+      "latitude": 37.92989,
+      "longitude": 41.63393
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "9838",
+      "name": "PERVARİ",
+      "latitude": 37.84046,
+      "longitude": 42.55704
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "9839",
+      "name": "SİİRT",
+      "latitude": 37.925,
+      "longitude": 41.9458
+    },
+    {
+      "provinceID": "568",
+      "provinceName": "SİİRT",
+      "id": "17888",
+      "name": "ŞIRVAN",
+      "latitude": 38.07743,
+      "longitude": 42.1559
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9840",
+      "name": "AYANCIK",
+      "latitude": 41.8213,
+      "longitude": 34.58721
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9841",
+      "name": "BOYABAT",
+      "latitude": 41.51051,
+      "longitude": 34.72721
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9842",
+      "name": "DİKMEN",
+      "latitude": 41.58783,
+      "longitude": 35.25055
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9843",
+      "name": "DURAĞAN",
+      "latitude": 41.40767,
+      "longitude": 35.17668
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9844",
+      "name": "ERFELEK",
+      "latitude": 41.86998,
+      "longitude": 34.86909
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9845",
+      "name": "GERZE",
+      "latitude": 41.73039,
+      "longitude": 35.08531
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9846",
+      "name": "SARAYDÜZÜ",
+      "latitude": 41.30002,
+      "longitude": 34.80938
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9847",
+      "name": "SİNOP",
+      "latitude": 42.0267,
+      "longitude": 35.1511
+    },
+    {
+      "provinceID": "569",
+      "provinceName": "SİNOP",
+      "id": "9848",
+      "name": "TÜRKELİ",
+      "latitude": 41.86604,
+      "longitude": 34.33974
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9849",
+      "name": "BEYTÜŞŞEBAP",
+      "latitude": 37.60941,
+      "longitude": 43.13868
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9850",
+      "name": "CİZRE",
+      "latitude": 37.31361,
+      "longitude": 42.16767
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9851",
+      "name": "GÜÇLÜKONAK",
+      "latitude": 37.52787,
+      "longitude": 41.95933
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9852",
+      "name": "İDİL",
+      "latitude": 37.29026,
+      "longitude": 41.81079
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9853",
+      "name": "SİLOPİ",
+      "latitude": 37.27278,
+      "longitude": 42.50684
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9854",
+      "name": "ŞIRNAK",
+      "latitude": 37.52,
+      "longitude": 42.459
+    },
+    {
+      "provinceID": "570",
+      "provinceName": "ŞIRNAK",
+      "id": "9855",
+      "name": "ULUDERE",
+      "latitude": 37.42458,
+      "longitude": 42.94502
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9856",
+      "name": "AKINCILAR",
+      "latitude": 40.05275,
+      "longitude": 38.37637
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9857",
+      "name": "ALTINYAYLA(S)",
+      "latitude": 39.25285,
+      "longitude": 36.78922
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9858",
+      "name": "DİVRİĞİ",
+      "latitude": 39.36146,
+      "longitude": 38.05324
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9859",
+      "name": "DOĞANŞAR",
+      "latitude": 40.16588,
+      "longitude": 37.5343
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9860",
+      "name": "GEMEREK",
+      "latitude": 39.26425,
+      "longitude": 36.09755
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9861",
+      "name": "GÖLOVA",
+      "latitude": 40.05131,
+      "longitude": 38.60342
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9862",
+      "name": "GÜRÜN",
+      "latitude": 38.77454,
+      "longitude": 37.15046
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9863",
+      "name": "HAFİK",
+      "latitude": 39.90445,
+      "longitude": 37.37748
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9864",
+      "name": "İMRANLI",
+      "latitude": 39.81013,
+      "longitude": 38.19276
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9865",
+      "name": "KANGAL",
+      "latitude": 39.17868,
+      "longitude": 37.39106
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9866",
+      "name": "KOYULHİSAR",
+      "latitude": 40.30969,
+      "longitude": 37.86624
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9867",
+      "name": "ŞARKIŞLA",
+      "latitude": 39.39596,
+      "longitude": 36.393
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9868",
+      "name": "SİVAS",
+      "latitude": 39.7506,
+      "longitude": 37.015
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9869",
+      "name": "SUŞEHRİ",
+      "latitude": 40.15466,
+      "longitude": 38.10861
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "17920",
+      "name": "ULAŞ",
+      "latitude": 39.41811,
+      "longitude": 37.11787
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9870",
+      "name": "YILDIZELİ",
+      "latitude": 39.86539,
+      "longitude": 36.52027
+    },
+    {
+      "provinceID": "571",
+      "provinceName": "SİVAS",
+      "id": "9871",
+      "name": "ZARA",
+      "latitude": 39.82863,
+      "longitude": 37.76655
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9872",
+      "name": "ÇERKEZKÖY",
+      "latitude": 41.28371,
+      "longitude": 27.99917
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9873",
+      "name": "ÇORLU",
+      "latitude": 41.13538,
+      "longitude": 27.82512
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "17904",
+      "name": "ERGENE",
+      "latitude": 41.27356,
+      "longitude": 27.71633
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9874",
+      "name": "HAYRABOLU",
+      "latitude": 41.18334,
+      "longitude": 27.10567
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "17905",
+      "name": "KAPAKLI",
+      "latitude": 41.3418,
+      "longitude": 27.95049
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9875",
+      "name": "M.EREĞLİSİ",
+      "latitude": 41.02537,
+      "longitude": 27.89732
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9876",
+      "name": "MALKARA",
+      "latitude": 40.90277,
+      "longitude": 26.93427
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9877",
+      "name": "SARAY",
+      "latitude": 41.43907,
+      "longitude": 27.89316
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9878",
+      "name": "ŞARKÖY",
+      "latitude": 40.70171,
+      "longitude": 27.15531
+    },
+    {
+      "provinceID": "572",
+      "provinceName": "TEKİRDAĞ",
+      "id": "9879",
+      "name": "TEKİRDAĞ",
+      "latitude": 40.9778,
+      "longitude": 27.5183
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9880",
+      "name": "ALMUS",
+      "latitude": 40.29533,
+      "longitude": 37.04359
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9881",
+      "name": "ARTOVA",
+      "latitude": 40.12752,
+      "longitude": 36.24615
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9882",
+      "name": "BAŞÇİFTLİK",
+      "latitude": 40.55248,
+      "longitude": 37.15765
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "17910",
+      "name": "ERBAA",
+      "latitude": 40.71044,
+      "longitude": 36.58381
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9883",
+      "name": "NİKSAR",
+      "latitude": 40.58454,
+      "longitude": 36.95721
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9884",
+      "name": "PAZAR (T)",
+      "latitude": 40.24917,
+      "longitude": 36.2412
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9885",
+      "name": "REŞADİYE",
+      "latitude": 40.41724,
+      "longitude": 37.38164
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9886",
+      "name": "SULUSARAY",
+      "latitude": 39.99708,
+      "longitude": 36.04711
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9887",
+      "name": "TOKAT",
+      "latitude": 40.3223,
+      "longitude": 36.5582
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9888",
+      "name": "TURHAL",
+      "latitude": 40.40449,
+      "longitude": 36.15993
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9889",
+      "name": "YEŞİLYURT",
+      "latitude": 39.99332,
+      "longitude": 36.24102
+    },
+    {
+      "provinceID": "573",
+      "provinceName": "TOKAT",
+      "id": "9890",
+      "name": "ZİLE",
+      "latitude": 40.23848,
+      "longitude": 35.79106
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9891",
+      "name": "AKÇAABAT",
+      "latitude": 40.95537,
+      "longitude": 39.51579
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9892",
+      "name": "ARAKLI",
+      "latitude": 40.72702,
+      "longitude": 39.96753
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9893",
+      "name": "ARSİN",
+      "latitude": 40.86585,
+      "longitude": 39.92752
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9894",
+      "name": "BEŞİKDÜZÜ",
+      "latitude": 41.01478,
+      "longitude": 39.19654
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9895",
+      "name": "ÇARŞIBAŞI",
+      "latitude": 41.04796,
+      "longitude": 39.40402
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9896",
+      "name": "ÇAYKARA",
+      "latitude": 40.62913,
+      "longitude": 40.28627
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9897",
+      "name": "DERNEKPAZARI",
+      "latitude": 40.78025,
+      "longitude": 40.20703
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9898",
+      "name": "DÜZKÖY",
+      "latitude": 40.87234,
+      "longitude": 39.3839
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9899",
+      "name": "HAYRAT",
+      "latitude": 40.76227,
+      "longitude": 40.40973
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9900",
+      "name": "KÖPRÜBAŞI (T)",
+      "latitude": 40.71521,
+      "longitude": 40.10529
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9901",
+      "name": "OF",
+      "latitude": 40.87764,
+      "longitude": 40.31485
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9902",
+      "name": "ŞALPAZARI",
+      "latitude": 40.87807,
+      "longitude": 39.18835
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9903",
+      "name": "SÜRMENE",
+      "latitude": 40.85247,
+      "longitude": 40.11506
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9904",
+      "name": "TONYA",
+      "latitude": 40.86857,
+      "longitude": 39.28371
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9905",
+      "name": "TRABZON",
+      "latitude": 41.005,
+      "longitude": 39.7225
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9906",
+      "name": "VAKFIKEBİR",
+      "latitude": 41.00315,
+      "longitude": 39.31829
+    },
+    {
+      "provinceID": "574",
+      "provinceName": "TRABZON",
+      "id": "9907",
+      "name": "YOMRA",
+      "latitude": 40.84576,
+      "longitude": 39.83545
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9908",
+      "name": "ÇEMİŞGEZEK",
+      "latitude": 39.04362,
+      "longitude": 38.9018
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9909",
+      "name": "HOZAT",
+      "latitude": 39.13088,
+      "longitude": 39.16881
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9910",
+      "name": "NAZİMİYE",
+      "latitude": 39.22692,
+      "longitude": 39.85222
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9911",
+      "name": "OVACIK",
+      "latitude": 39.35461,
+      "longitude": 39.26941
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9912",
+      "name": "PERTEK",
+      "latitude": 38.90748,
+      "longitude": 39.32608
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9913",
+      "name": "PÜLÜMÜR",
+      "latitude": 39.4619,
+      "longitude": 40.01778
+    },
+    {
+      "provinceID": "575",
+      "provinceName": "TUNCELİ",
+      "id": "9914",
+      "name": "TUNCELİ",
+      "latitude": 39.1064,
+      "longitude": 39.5472
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "9915",
+      "name": "BANAZ",
+      "latitude": 38.77815,
+      "longitude": 29.76292
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "9916",
+      "name": "ESME",
+      "latitude": 38.42352,
+      "longitude": 28.9775
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "9917",
+      "name": "KARAHALLI",
+      "latitude": 38.35465,
+      "longitude": 29.52766
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "9918",
+      "name": "SİVASLI",
+      "latitude": 38.52747,
+      "longitude": 29.64019
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "17909",
+      "name": "ULUBEY",
+      "latitude": 38.41039,
+      "longitude": 29.26397
+    },
+    {
+      "provinceID": "576",
+      "provinceName": "UŞAK",
+      "id": "9919",
+      "name": "UŞAK",
+      "latitude": 38.6778,
+      "longitude": 29.4042
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9920",
+      "name": "BAHÇESARAY",
+      "latitude": 38.07089,
+      "longitude": 42.79568
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9921",
+      "name": "BAŞKALE",
+      "latitude": 38.03615,
+      "longitude": 44.11943
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9922",
+      "name": "ÇALDIRAN",
+      "latitude": 39.13579,
+      "longitude": 43.97713
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9923",
+      "name": "ÇATAK",
+      "latitude": 37.98172,
+      "longitude": 43.09493
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9924",
+      "name": "EDREMİT (V)",
+      "latitude": 38.40126,
+      "longitude": 43.28943
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9925",
+      "name": "ERCİŞ",
+      "latitude": 39.12379,
+      "longitude": 43.33588
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9926",
+      "name": "GEVAŞ",
+      "latitude": 38.37324,
+      "longitude": 42.94233
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "17912",
+      "name": "GÜRPINAR",
+      "latitude": 38.13362,
+      "longitude": 43.62466
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9927",
+      "name": "MURADİYE",
+      "latitude": 38.96559,
+      "longitude": 43.72819
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9928",
+      "name": "ÖZALP",
+      "latitude": 38.72477,
+      "longitude": 44.01253
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9929",
+      "name": "SARAY (V)",
+      "latitude": 38.51893,
+      "longitude": 44.1842
+    },
+    {
+      "provinceID": "577",
+      "provinceName": "VAN",
+      "id": "9930",
+      "name": "VAN",
+      "latitude": 38.4942,
+      "longitude": 43.38
+    },
+    {
+      "provinceID": "578",
+      "provinceName": "YALOVA",
+      "id": "9931",
+      "name": "ALTINOVA",
+      "latitude": 40.65515,
+      "longitude": 29.48431
+    },
+    {
+      "provinceID": "578",
+      "provinceName": "YALOVA",
+      "id": "9932",
+      "name": "ARMUTLU",
+      "latitude": 40.5258,
+      "longitude": 28.90557
+    },
+    {
+      "provinceID": "578",
+      "provinceName": "YALOVA",
+      "id": "9933",
+      "name": "ÇINARCIK",
+      "latitude": 40.60514,
+      "longitude": 29.05258
+    },
+    {
+      "provinceID": "578",
+      "provinceName": "YALOVA",
+      "id": "9934",
+      "name": "TERMAL",
+      "latitude": 40.57568,
+      "longitude": 29.18087
+    },
+    {
+      "provinceID": "578",
+      "provinceName": "YALOVA",
+      "id": "9935",
+      "name": "YALOVA",
+      "latitude": 40.655,
+      "longitude": 29.2769
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9936",
+      "name": "AKDAĞMADENİ",
+      "latitude": 39.70796,
+      "longitude": 35.87196
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9937",
+      "name": "AYDINCIK (Y)",
+      "latitude": 40.15491,
+      "longitude": 35.27608
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9938",
+      "name": "BOĞAZLIYAN",
+      "latitude": 39.21321,
+      "longitude": 35.23929
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9939",
+      "name": "ÇANDIR",
+      "latitude": 39.26702,
+      "longitude": 35.52261
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9940",
+      "name": "ÇAYIRALAN",
+      "latitude": 39.39495,
+      "longitude": 35.73747
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9941",
+      "name": "ÇEKEREK",
+      "latitude": 40.0367,
+      "longitude": 35.50122
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9942",
+      "name": "KADIŞEHRİ",
+      "latitude": 40.00037,
+      "longitude": 35.81534
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9943",
+      "name": "SARAYKENT",
+      "latitude": 39.76006,
+      "longitude": 35.55933
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9944",
+      "name": "SARIKAYA",
+      "latitude": 39.50157,
+      "longitude": 35.39436
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "17879",
+      "name": "ŞEFAATLİ",
+      "latitude": 39.48186,
+      "longitude": 34.79308
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9946",
+      "name": "SORGUN",
+      "latitude": 39.80899,
+      "longitude": 35.24268
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9947",
+      "name": "YENİFAKILI",
+      "latitude": 39.2381,
+      "longitude": 35.00277
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9948",
+      "name": "YERKÖY",
+      "latitude": 39.75932,
+      "longitude": 34.40396
+    },
+    {
+      "provinceID": "579",
+      "provinceName": "YOZGAT",
+      "id": "9949",
+      "name": "YOZGAT",
+      "latitude": 39.8208,
+      "longitude": 34.8083
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9950",
+      "name": "ALAPLI",
+      "latitude": 41.10145,
+      "longitude": 31.49717
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9951",
+      "name": "ÇAYCUMA",
+      "latitude": 41.44807,
+      "longitude": 32.11485
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9952",
+      "name": "DEVREK",
+      "latitude": 41.14996,
+      "longitude": 31.95114
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9953",
+      "name": "GÖKÇEBEY",
+      "latitude": 41.30714,
+      "longitude": 32.18687
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9954",
+      "name": "KARADENİZ EREĞLİ",
+      "latitude": 41.23979,
+      "longitude": 31.61475
+    },
+    {
+      "provinceID": "580",
+      "provinceName": "ZONGULDAK",
+      "id": "9955",
+      "name": "ZONGULDAK",
+      "latitude": 41.4564,
+      "longitude": 31.7986
+    }
+  ]
+}

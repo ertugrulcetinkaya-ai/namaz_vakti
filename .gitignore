@@ -12,3 +12,8 @@ app/build/
 review_bundles/
 gradle/wrapper/*.jar
 !gradle/wrapper/gradle-wrapper.jar
+
+# Local iOS project and signing configuration
+ios/NamazVakti.xcodeproj/
+ios/build/
+ios/Local.xcconfig
