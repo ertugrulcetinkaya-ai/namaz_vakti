@@ -60,14 +60,27 @@ enum BackgroundPrayerRefresh {
                 task.setTaskCompleted(success: false)
                 return
             }
-            Task { @MainActor [weak model] in
+
+            let completion = BackgroundRefreshCompletion()
+            let refreshWork = Task { @MainActor [weak model] in
+                guard !Task.isCancelled else {
+                    completion.finish(refreshTask, success: false)
+                    return
+                }
                 guard let model else {
-                    refreshTask.setTaskCompleted(success: false)
+                    completion.finish(refreshTask, success: false)
                     return
                 }
                 await model.refresh()
-                refreshTask.setTaskCompleted(success: model.snapshot?.isOffline == false)
+                let succeeded = model.snapshot?.isOffline == false && !Task.isCancelled
+                completion.finish(refreshTask, success: succeeded)
+                guard !Task.isCancelled else { return }
                 schedule()
+            }
+
+            refreshTask.expirationHandler = {
+                refreshWork.cancel()
+                completion.finish(refreshTask, success: false)
             }
         }
     }
@@ -77,5 +90,23 @@ enum BackgroundPrayerRefresh {
         let request = BGAppRefreshTaskRequest(identifier: identifier)
         request.earliestBeginDate = Date(timeIntervalSinceNow: 12 * 60 * 60)
         try? BGTaskScheduler.shared.submit(request)
+    }
+}
+
+private final class BackgroundRefreshCompletion: @unchecked Sendable {
+    private let lock = NSLock()
+    private var didComplete = false
+
+    func finish(_ task: BGAppRefreshTask, success: Bool) {
+        lock.lock()
+        guard !didComplete else {
+            lock.unlock()
+            return
+        }
+        didComplete = true
+        lock.unlock()
+
+        task.expirationHandler = nil
+        task.setTaskCompleted(success: success)
     }
 }
