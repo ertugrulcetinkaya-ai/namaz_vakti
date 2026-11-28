@@ -71,6 +71,7 @@ final class AppModel: ObservableObject {
             snapshot = freshSnapshot
             await scheduleNotifications(for: freshSnapshot, district: district)
         } catch {
+            guard !Task.isCancelled else { return }
             if let cached = await repository.cachedSnapshot(districtID: district.id) {
                 snapshot = cached
                 await scheduleNotifications(for: cached, district: district)
@@ -94,8 +95,12 @@ final class AppModel: ObservableObject {
         await scheduleNotifications(for: snapshot, district: selectedDistrict)
     }
 
-    func appBecameActive() async {
-        await refresh()
+    func appBecameActive(now: Date = Date()) async {
+        if AppActivationRefreshPolicy.shouldRefreshNetwork(snapshot: snapshot, now: now) {
+            await refresh()
+        } else if let snapshot {
+            await scheduleNotifications(for: snapshot, district: selectedDistrict)
+        }
     }
 
     private func scheduleNotifications(for snapshot: PrayerSnapshot?, district: District?) async {
