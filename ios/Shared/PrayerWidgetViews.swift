@@ -30,9 +30,11 @@ public struct PrayerWidgetView: View {
 
     public var body: some View {
         ZStack {
-            PrayerWidgetStyle.emerald.ignoresSafeArea()
+            if displayedFamily != .accessoryRectangular {
+                PrayerWidgetStyle.emerald.ignoresSafeArea()
+            }
             Group {
-                switch familyOverride ?? environmentFamily {
+                switch displayedFamily {
                 case .systemSmall:
                     small
                 case .systemMedium:
@@ -46,8 +48,16 @@ public struct PrayerWidgetView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .containerBackground(for: .widget) {
-            PrayerWidgetStyle.emerald
+            if displayedFamily == .accessoryRectangular {
+                AccessoryWidgetBackground()
+            } else {
+                PrayerWidgetStyle.emerald
+            }
         }
+    }
+
+    private var displayedFamily: WidgetFamily {
+        familyOverride ?? environmentFamily
     }
 
     private var small: some View {
@@ -69,7 +79,7 @@ public struct PrayerWidgetView: View {
                     .foregroundStyle(.white)
                     .lineLimit(1)
                     .minimumScaleFactor(0.72)
-                Text("\(PrayerClock.displayTime(prayerDate))’e kalan")
+                Text("\(prayer.displayName) vaktine kalan")
                     .font(PrayerWidgetStyle.body(11))
                     .foregroundStyle(.white.opacity(0.72))
             } else {
@@ -151,7 +161,6 @@ public struct PrayerWidgetView: View {
                 if let date = entry.nextPrayerDate {
                     Text(date, style: .timer)
                         .font(PrayerWidgetStyle.body(12).monospacedDigit())
-                        .foregroundStyle(PrayerWidgetStyle.gold)
                 } else {
                     Text("Vakitleri görmek için uygulamayı açın")
                         .font(PrayerWidgetStyle.body(10))
@@ -159,6 +168,6 @@ public struct PrayerWidgetView: View {
                 }
             }
         }
-        .foregroundStyle(.white)
+        .foregroundStyle(.primary)
     }
 }

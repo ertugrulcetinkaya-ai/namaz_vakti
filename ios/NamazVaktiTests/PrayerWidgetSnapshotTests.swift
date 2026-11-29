@@ -50,7 +50,9 @@ final class PrayerWidgetSnapshotTests: XCTestCase {
         ]
 
         for (name, family, size) in configurations {
-            let controller = UIHostingController(rootView: PrayerWidgetView(entry: entry, family: family))
+            let content = PrayerWidgetView(entry: entry, family: family)
+                .environment(\.colorScheme, family == .accessoryRectangular ? .dark : .light)
+            let controller = UIHostingController(rootView: content)
             let window = UIWindow(frame: CGRect(origin: .zero, size: size))
             window.rootViewController = controller
             window.makeKeyAndVisible()
