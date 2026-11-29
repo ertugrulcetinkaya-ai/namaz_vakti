@@ -88,15 +88,18 @@ public actor PrayerCacheStore {
 
     public init(
         directory: URL? = nil,
-        fileManager: FileManager = .default
+        fileManager: FileManager = .default,
+        migrateLegacyCache: Bool = false
     ) {
         self.fileManager = fileManager
         if let directory {
             self.directory = directory
         } else {
-            let support = fileManager.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
-                ?? fileManager.temporaryDirectory
+            let support = SharedContainer.applicationSupportDirectory(fileManager: fileManager)
             self.directory = support.appendingPathComponent("PrayerCalendars", isDirectory: true)
+            if migrateLegacyCache {
+                SharedContainer.migrateLegacyPrayerCacheIfNeeded(to: self.directory, fileManager: fileManager)
+            }
         }
     }
 

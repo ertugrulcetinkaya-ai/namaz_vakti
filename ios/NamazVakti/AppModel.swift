@@ -1,5 +1,6 @@
 import Combine
 import Foundation
+import WidgetKit
 
 @MainActor
 final class AppModel: ObservableObject {
@@ -16,9 +17,9 @@ final class AppModel: ObservableObject {
     private var didBootstrap = false
 
     init(
-        settings: SettingsStore = SettingsStore(),
+        settings: SettingsStore = SettingsStore(migrateLegacyValues: true),
         catalog: DistrictCatalog? = try? DistrictCatalog(),
-        repository: PrayerRepository = PrayerRepository(),
+        repository: PrayerRepository = PrayerRepository(cache: PrayerCacheStore(migrateLegacyCache: true)),
         notifications: LocalNotificationManager = .shared
     ) {
         self.settings = settings
@@ -44,6 +45,7 @@ final class AppModel: ObservableObject {
 
     func selectDistrict(_ district: District) async {
         settings.selectedDistrictID = district.id
+        WidgetCenter.shared.reloadAllTimelines()
         snapshot = await repository.cachedSnapshot(districtID: district.id)
         errorMessage = nil
         await scheduleNotifications(for: nil, district: district)
@@ -70,6 +72,7 @@ final class AppModel: ObservableObject {
             let freshSnapshot = try await repository.refresh(district: district)
             snapshot = freshSnapshot
             await scheduleNotifications(for: freshSnapshot, district: district)
+            WidgetCenter.shared.reloadAllTimelines()
         } catch {
             guard !Task.isCancelled else { return }
             if let cached = await repository.cachedSnapshot(districtID: district.id) {
