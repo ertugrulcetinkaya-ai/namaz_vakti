@@ -25,10 +25,14 @@ public final class SettingsStore: ObservableObject {
         Set(notificationKeys.compactMap(PrayerTimeID.init(rawValue:)))
     }
 
-    public init(defaults: UserDefaults = .standard) {
-        self.defaults = defaults
-        selectedDistrictID = defaults.string(forKey: districtKey)
-        notificationKeys = Set(defaults.stringArray(forKey: notificationsKey) ?? [])
+    public init(defaults: UserDefaults? = nil, migrateLegacyValues: Bool = false) {
+        let storage = defaults ?? SharedContainer.userDefaults()
+        if migrateLegacyValues {
+            SharedContainer.migrateLegacySettingsIfNeeded(from: .standard, to: storage)
+        }
+        self.defaults = storage
+        selectedDistrictID = storage.string(forKey: districtKey)
+        notificationKeys = Set(storage.stringArray(forKey: notificationsKey) ?? [])
     }
 
     public func isNotificationEnabled(for prayer: PrayerTimeID) -> Bool {

@@ -17,6 +17,14 @@ DEVELOPMENT_TEAM = ABCDE12345
 
 Team kimliği Xcode → Settings → Accounts bölümünde görünür. Apple ID parolanızı veya başka bir sırrı depoya yazmayın.
 
+## Widget
+
+WidgetKit uzantısı ana ekran için küçük ve orta boyutları, kilit ekranı için dikdörtgen boyutu sunar. Widget, `group.io.github.ertugrulcetinkaya.namazvakti` App Group kapsayıcısındaki ayarları ve `PrayerCalendars` önbelleğini uygulamayla paylaşır. İlk açılışta eski ilçe ve bildirim tercihleri ile önbellek dosyaları bir kez ortak kapsayıcıya kopyalanır. Uygulama ilçe seçimini veya ağ verisini yenilediğinde widget zaman çizelgeleri yeniden yüklenir.
+
+Zaman çizelgesi İstanbul saat dilimindeki vakit geçişlerini ve gece yarısını iki gün ileriye kadar içerir; yenileme politikası `.atEnd`'dir. Widget eklemek için iPhone ana ekranında boş alana basılı tutup **Düzenle → Widget Ekle → Namaz Vakti**'ni seçin. Kilit ekranında kilit ekranını basılı tutup **Özelleştir → Kilit Ekranı → Widget Ekle** yolunu kullanın.
+
+App Group, uygulama ve uzantı hedefinde işaretlidir; simülatörde iki hedef aynı ayar ve önbellek kapsayıcısını kullandı. Fiziksel cihazda imzalı derleme denendi ancak Xcode, geliştirici hesabını ve uygulama/uzantı provisioning profillerini bulamadığı için App Group yetkisi doğrulanamadı. Şu an `StaticConfiguration` ve ortak kapsayıcı yolu kullanılıyor; App Group yetkisinin reddedildiğine dair hata görülmediğinden App Intent yedeği etkin değil. Profil açıkça `application-groups` yetkisini reddederse widget başına ilçe seçimi ve uzantı önbelleği sağlayan AppIntentConfiguration yedeğine geçin.
+
 ## iPhone'a yükleme
 
 `ios/scripts/install-device.sh` USB ile bağlı iPhone'u bulur, Release derlemesi alır ve uygulamayı yükler. iPhone bulunmazsa betik Türkçe bağlantı adımlarını yazar ve derlemeyi başlatmaz.

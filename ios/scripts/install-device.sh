@@ -6,12 +6,19 @@ IOS_DIR="$(CDPATH= cd "$(dirname "$0")/.." && pwd)"
 
 DEVICE_OUTPUT="$(xcrun devicectl list devices 2>&1 || true)"
 DEVICE_ID="$(printf '%s\n' "$DEVICE_OUTPUT" | awk '
-  tolower($0) ~ /iphone/ && tolower($0) ~ /connected/ && tolower($0) !~ /simulated/ {
+  tolower($NF) == "physical" {
+    state = ""
     for (i = 1; i <= NF; i++) {
-      if ($i ~ /^[[:xdigit:]-]{36}$/) { print $i; exit }
+      if (tolower($i) == "connected" || tolower($i) == "available") state = tolower($i)
+    }
+    if (state == "") next
+    for (i = 1; i <= NF; i++) {
       value = $i
       gsub(/[<>]/, "", value)
-      if (value ~ /^[[:xdigit:]-]{36}$/) { print value; exit }
+      if (value ~ /^[[:xdigit:]-]+$/ && value ~ /[[:digit:]]/ && length(value) >= 20 && length(value) <= 40) {
+        print value
+        exit
+      }
     }
   }
 ')"
